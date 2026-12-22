@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Submit a new hypothesis or experiment (open a draft PR)
+    url: https://github.com/DenisSergeevitch/whales2human/blob/main/CONTRIBUTING.md
+    about: New research hypotheses, replications, and negative results belong in a draft PR following AGENTS.md.

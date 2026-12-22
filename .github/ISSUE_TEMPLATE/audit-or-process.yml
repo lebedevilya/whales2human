@@ -1,0 +1,41 @@
+name: Methodological audit, data request, or process proposal
+description: Request a methodological audit, new data/coverage check, or repository-workflow improvement before opening a PR.
+title: "[Audit/Process] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form for work that benefits from discussion before implementation (methodological audits, data requests, or workflow/tooling proposals).
+        For a new research hypothesis or replication, open a draft PR following [CONTRIBUTING.md](https://github.com/DenisSergeevitch/whales2human/blob/main/CONTRIBUTING.md).
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Type of request
+      options:
+        - Methodological audit of an existing finding or PR
+        - Follow-up / independent-data request
+        - Repository workflow or tooling improvement
+        - Source credit or documentation correction
+    validations:
+      required: true
+  - type: input
+    id: related
+    attributes:
+      label: Related track, finding, or PR(s)
+      placeholder: "e.g., W01, T-1290, #434"
+    validations:
+      required: false
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or question
+      description: State the specific gap, confound, or workflow bottleneck concisely.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence, affected files, or proposed check
+      description: Link specific files, source IDs, or a falsifiable check that would resolve this issue.
+    validations:
+      required: true
