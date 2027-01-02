@@ -2,7 +2,7 @@
 
 **Rarely, in the part we could judge. Of 38 studies with a moved number that we read, 2 print another verdict word under some other set of random numbers. For all 314 compared studies that is an estimate of 1.9% (95% 0.0 to 5.4%). Both print their published word again with 9,999 seeds per half or with every sign pattern counted.** Most studies could not be judged here: 314 of 1,695 that we set out to run.
 
-@lebedevilya with an AI agent, 2 and 3 January 2027. Exploratory: the same programs on the same recordings. [Plan](plan.md), committed before any program was run, with dated notes. This is the second half of [#5784](https://github.com/DenisSergeevitch/whales2human/pull/5784), which asked the same of our own studies (6 of 42 words changed). It follows [T-2702](../seed-audit/README.md) by @Danikanik, whose [seeded.py](../seed-audit/seeded.py) changes the seeds from outside. The studies and their results are their authors'. Their pages are not changed.
+@lebedevilya with an AI agent, 2 and 3 January 2027. Exploratory: the same programs on the same recordings. [Plan](plan.md), committed before any program was run, with dated notes. This is the second half of [the same check of our own studies](../seed-audit-own/README.md) ([#5784](https://github.com/DenisSergeevitch/whales2human/pull/5784), 6 of 42 words changed). It follows [T-2702](../seed-audit/README.md) by @Danikanik, whose [seeded.py](../seed-audit/seeded.py) changes the seeds from outside. The studies and their results are their authors'. Their pages are not changed.
 
 ## Which studies
 
