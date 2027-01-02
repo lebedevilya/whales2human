@@ -1,0 +1,74 @@
+# T-2702 follow-up: do verdicts of other authors' later studies hang on the random numbers? The plan
+
+2 January 2027, written before any program was run for this question. Owner @lebedevilya, with an AI agent.
+
+[T-2702](../seed-audit/README.md) by @Danikanik asked this for every published command on main at `bc7f460bc`. Our [#5784](https://github.com/DenisSergeevitch/whales2human/pull/5784) asks it for the studies that we wrote after that. This is the other half: studies by other authors added since 24 December 2026. The words, windows and classes are those of #5784.
+
+## Which studies
+
+Counted on commit `1a41db49804f55dfccce705b48296a045ff55493` of main. The count of every step is printed and kept.
+
+1. **New programs.** Every `.py` file under `experiments/` that is in the tree of that commit and not in the tree of `30b3fe95ea4aebfe6807cb1435a197a4b825eed7`, the last commit of main before 24 December 2026 00:00 UTC.
+2. **Of other authors.** The author of a file is the git author name of the oldest commit that added this path (`git log --reverse --no-renames --diff-filter=A`). Files of the author "Ilya Lebedev" are ours and are left out.
+3. **Study.** The first folder below `experiments/`. A file directly in `experiments/` is its own study.
+4. **Random numbers.** Keep a study if one of these files draws, by the function `drawing()` of [audit.py](../seed-audit/audit.py): it names `random`, `default_rng`, `RandomState`, `random_state` or `rng` in its text, or imports or names a program that does.
+5. **Published command.** Keep a study if such a program has a command in a code block of a tracked page, as found by `blocks()` of [fault-audit/audit.py](../fault-audit/audit.py) (#2032 by @sergey-nechaev). Programs whose path or arguments name a test, a power run or a self-test are left out, as in T-2702 (`SKIP` of audit.py).
+6. **Not compared before.** Leave out a study for which T-2702 already compared runs: [commands.csv](../seed-audit/commands.csv) has a row of its programs with a result other than `too slow`, `error`, `input missing` or `no seed set`.
+7. **Safe to run.** Before any run the text of each program of a block, and of every repository program that it imports or names (followed to the end), is searched. A study is left out if one of them (a) imports a network library or calls `urlopen` or `urlretrieve`, (b) starts a program other than Python (`sys.executable`) or git, or starts one in a form that the search cannot read, (c) deletes files or folders (`rmtree`, `remove`, `unlink`, `rmdir`), (d) unpickles (`pickle`, `joblib.load`, `torch.load`, `read_pickle`, `allow_pickle=True`) or (e) names a home folder (`expanduser`, `Path.home`). The patterns are in `run.py`. This is a screen on text. The fence below is the barrier.
+8. **Inputs.** We hold S01 (`DominicaCodas.csv` and `sperm-whale-dialogues.csv`), S02, the S03 table of Galápagos codas, S19A, S782M and the Watkins table, beside what is in the repository. A study whose commands stop for another input is counted as `input missing`. No text rule guesses this before the run.
+
+## Order, time and fence
+
+* The studies left after step 7 are sorted by name and shuffled with Python's `random.Random(20270102).shuffle`. They run in this order.
+* Two studies at a time. A command that takes more than **60 s** is stopped (`too slow`). No new study is started after **4 hours** of wall time in stage 1. The rest are `not reached`. The order is random, so the part that was reached is a fair sample of the whole.
+* [audit.py](../seed-audit/audit.py) and [seeded.py](../seed-audit/seeded.py) of T-2702 and the fenced running of fault-audit are imported unchanged. `run.py` only chooses the studies, their order and the budget.
+* The whole runner is inside one `sandbox-exec` profile: no network, no writing outside the scratch folder, no reading of `~/.ssh`, `~/.aws`, `~/.config`, `~/.gnupg`, `~/.claude`, `~/Library/Keychains`, `~/Library/Application Support` or `~/Documents`, no keychain service, and only Python and git can be started. macOS does not allow a sandbox inside a sandbox, so `run.py` tells the imported module not to add its own, narrower, fence. It stops before the first program if a write outside or a connection succeeds.
+* Python 3.13.3, numpy 2.6.0, scipy 1.18.1. No program of a study is edited in stages 1 and 2. Programs run in a copy of the repository outside the checkout.
+
+## Stage 1: the sieve
+
+Every command runs with its published seeds (`K = 0`) and with `K = 1` and `K = 2`. A study gets one of these states, by the first that applies to any of its commands that draw:
+
+* `compared`: at least one command set a seed, ran with all three and could be compared.
+* otherwise `input missing`, `error`, `too slow`, `stops under other seeds`, `other number of lines` or `no seed set`, as audit.py sorts them.
+
+**Reproduction.** A file that the `K = 0` run writes and that has a committed file of the same name in the study folder is compared with it: the same numbers (to nine digits) and the same verdict words. A study with a file that differs is `not reproduced` and is not judged. A study with no such file is `unchecked`, and this is counted. For every study that is read, the deciding number at `K = 0` must also be the published one.
+
+**Moved.** A compared study has `moved` if the sieve of T-2702 (`crossings` of audit.py) finds, between `K = 0` and another `K`, a changed verdict word, a p that crosses .05, .025 or .01, a number between 0 and .2 that crosses .05, or a moving p from .004 to .09. Otherwise it **holds by the sieve**. The sieve reads printed lines and written files only.
+
+## Reading
+
+The moved studies are read in the same random order, at most **40**. The others are listed as `moved, not read`. For each read study we take from its page and plan the word and the **deciding numbers**: a number that comes from random draws and is compared with a limit by the verdict rule. At most three per study, first those that could turn the word alone, then those nearest their limit in units of the window. Most moved numbers decide nothing. Then the study is `holds` and the reason is written down. `reading.csv` holds page, word, number, limit, draws, and what the current page already says (on its limit, withdrawn, qualified, or an earlier check with other seeds, by anyone). It is **committed before stage 2**. A page's later notes are read, and the repository is searched for seed checks of the study by others.
+
+A study whose page gives no rule with a limit on a random number is marked `no draw in the rule`.
+
+## Stages 2 and 3
+
+* **Stage 2:** 24 more sets, `K = 3 to 26`, for a read study in which the word differs in stage 1, or a deciding number crosses its limit, or a deciding number that can turn the word lies within its window of the limit at `K = 0`. Windows:
+  * a p from `N` shuffles against limit `L`: `3·sqrt(L(1−L)/N)`;
+  * an end of a 95% interval from `B` draws against a limit: `2·w/sqrt(B)`, `w` the width of the interval at `K = 0`;
+  * a count out of `n` random worlds or runs against limit `c`: `3·sqrt(n·q(1−q))`, `q = c/n`;
+  * any other number from `B` draws against limit `L`: `3·|L|/sqrt(2B)`.
+* **Stage 3:** at most 10 studies whose word differs in at least one of the 26 other sets get many more draws: every count of draws behind a deciding number is raised to at least 9,999, by changing that constant in a scratch copy. Published seeds, one run, limit 3,600 s.
+
+## Classes and the answer
+
+* **holds:** in every run the word is the published one and every deciding number is on its published side.
+* **number on its limit:** a deciding number changes sides in some set, the word never does.
+* **word hangs on the draw:** the word differs in at least one set. **On the wrong side** if more than half of the other sets differ.
+
+**The answer** is how many of the compared studies have a word that hangs on the draw, and how many print another word with many draws. Compared means `compared` and not `not reproduced`. A compared study that did not move counts as holding, on three sets only. If more studies moved than were read, the read ones stand for the moved ones: the share is (hanging among read / read) times (moved / compared). The 95% interval is a percentile bootstrap that draws **authors** with replacement (10,000 draws, `random.Random(20270103)`), because one author holds many studies. We give the share with and without the author who has the most compared studies. "Verdicts of later studies hang on the random numbers" fails if no word changes in any set.
+
+## Tone
+
+We publish a list. No page or record of another author is changed. Studies are named by folder or track, and there is no table by author.
+
+## What was seen before, and rivals
+
+Exploratory: the same programs on the same recordings. Before this plan we had the results of T-2702, and of our #5784 for our own studies (6 of 42 words change). A quick scan gave rough sizes: about 3,600 study folders added since 24 December by others, about 1,590 that use random numbers, about 420 naming a checksum of a table we hold. No program of these studies was run by us for this question.
+
+The strongest rival to a reassuring share: many words may be settled by a number that no draw can move, such as a sign or a count of dates, and many programs never run here (missing inputs, over 60 s). Both are counted. A second rival: the sieve misses a verdict that rests on an interval or a count whose printed word does not change.
+
+## What it cannot show
+
+A word that survives new seeds is not thereby right. Nothing here checks data, plans, clocks or code. Draws made by other means than `random` and `numpy.random` are not changed. Slow studies are not covered, and they may differ from fast ones. This says nothing new about whales.
