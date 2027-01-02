@@ -1,0 +1,334 @@
+study,seeds,kind,name,value
+s02-5click-ici32-vs-dur,0,word,word,NOT_SUPPORTED
+s02-5click-ici32-vs-dur,1,word,word,NOT_SUPPORTED
+s02-5click-ici32-vs-dur,2,word,word,NOT_SUPPORTED
+s02-5click-ici32-vs-dur,0,number,p G4,0.009099090090990901
+s02-5click-ici32-vs-dur,1,number,p G4,0.006899310068993101
+s02-5click-ici32-vs-dur,2,number,p G4,0.009099090090990901
+s02-5click-ici32-vs-dur,0,number,p G3,0.00039996000399960006
+s02-5click-ici32-vs-dur,1,number,p G3,0.00029997000299970003
+s02-5click-ici32-vs-dur,2,number,p G3,0.00039996000399960006
+s02-5click-ici32-vs-dur,0,number,p G1,0.14258574142585742
+s02-5click-ici32-vs-dur,1,number,p G1,0.14758524147585242
+s02-5click-ici32-vs-dur,2,number,p G1,0.1356864313568643
+short-long-motifs,0,word,word,False
+short-long-motifs,1,word,word,False
+short-long-motifs,2,word,word,False
+short-long-motifs,0,number,gain over shuffled copies (bits),-0.03402590023127993
+short-long-motifs,1,number,gain over shuffled copies (bits),-0.03776145604514146
+short-long-motifs,2,number,gain over shuffled copies (bits),-0.002249025278409593
+s01-5r1-cv-vs-duration,0,word,word,NOT_SUPPORTED
+s01-5r1-cv-vs-duration,1,word,word,NOT_SUPPORTED
+s01-5r1-cv-vs-duration,2,word,word,NOT_SUPPORTED
+s01-5r1-cv-vs-duration,0,number,p G4,0.0082991700829917
+s01-5r1-cv-vs-duration,1,number,p G4,0.009299070092990702
+s01-5r1-cv-vs-duration,2,number,p G4,0.010298970102989701
+s01-5r1-cv-vs-duration,0,number,p G1,9.999000099990002e-05
+s01-5r1-cv-vs-duration,1,number,p G1,0.00029997000299970003
+s01-5r1-cv-vs-duration,2,number,p G1,0.00039996000399960006
+s01-5r1-cv-vs-duration,0,number,p G2,0.051094890510948905
+s01-5r1-cv-vs-duration,1,number,p G2,0.0504949505049495
+s01-5r1-cv-vs-duration,2,number,p G2,0.05169483051694831
+s09-iff-rival-size,0,word,word,FAILED (well-powered null)
+s09-iff-rival-size,1,word,word,FAILED (well-powered null)
+s09-iff-rival-size,2,word,word,FAILED (well-powered null)
+s09-iff-rival-size,0,word,word arm 2,FAILED (well-powered null)
+s09-iff-rival-size,1,word,word arm 2,FAILED (well-powered null)
+s09-iff-rival-size,2,word,word arm 2,FAILED (well-powered null)
+s09-iff-rival-size,0,number,"one-sided p, arm 1",0.0854
+s09-iff-rival-size,1,number,"one-sided p, arm 1",0.0857
+s09-iff-rival-size,2,number,"one-sided p, arm 1",0.0826
+s09-iff-rival-size,0,number,"p of the gap, arm 2",0.0821
+s09-iff-rival-size,1,number,"p of the gap, arm 2",0.0832
+s09-iff-rival-size,2,number,"p of the gap, arm 2",0.0865
+s782m-5click-edge-vs-interior,0,word,word,NOT_SUPPORTED
+s782m-5click-edge-vs-interior,1,word,word,NOT_SUPPORTED
+s782m-5click-edge-vs-interior,2,word,word,NOT_SUPPORTED
+s782m-5click-edge-vs-interior,0,number,p G3,0.031796820317968204
+s782m-5click-edge-vs-interior,1,number,p G3,0.0331966803319668
+s782m-5click-edge-vs-interior,2,number,p G3,0.030996900309969003
+s782m-5click-edge-vs-interior,0,number,p G1,0.0034996500349965005
+s782m-5click-edge-vs-interior,1,number,p G1,0.005099490050994901
+s782m-5click-edge-vs-interior,2,number,p G1,0.0032996700329967
+s782m-5click-edge-vs-interior,0,number,p P1,9.999000099990002e-05
+s782m-5click-edge-vs-interior,1,number,p P1,9.999000099990002e-05
+s782m-5click-edge-vs-interior,2,number,p P1,9.999000099990002e-05
+s19a-same-vs-cross-caller-nclicks-lag1,0,word,word,NOT_SUPPORTED
+s19a-same-vs-cross-caller-nclicks-lag1,1,word,word,NOT_SUPPORTED
+s19a-same-vs-cross-caller-nclicks-lag1,2,word,word,NOT_SUPPORTED
+s19a-same-vs-cross-caller-nclicks-lag1,0,number,p G3,0.0082991700829917
+s19a-same-vs-cross-caller-nclicks-lag1,1,number,p G3,0.008099190080991902
+s19a-same-vs-cross-caller-nclicks-lag1,2,number,p G3,0.006899310068993101
+s19a-same-vs-cross-caller-nclicks-lag1,0,number,p G4,0.000999900009999
+s19a-same-vs-cross-caller-nclicks-lag1,1,number,p G4,0.00039996000399960006
+s19a-same-vs-cross-caller-nclicks-lag1,2,number,p G4,0.0005999400059994001
+s19a-same-vs-cross-caller-nclicks-lag1,0,number,p G2,0.0007999200079992001
+s19a-same-vs-cross-caller-nclicks-lag1,1,number,p G2,0.00029997000299970003
+s19a-same-vs-cross-caller-nclicks-lag1,2,number,p G2,0.0004999500049995
+s782m-4click-gap2-vs-gap1-symmetry,0,word,word,NOT_SUPPORTED
+s782m-4click-gap2-vs-gap1-symmetry,1,word,word,NOT_SUPPORTED
+s782m-4click-gap2-vs-gap1-symmetry,2,word,word,NOT_SUPPORTED
+s782m-4click-gap2-vs-gap1-symmetry,0,number,p G1,0.0040995900409959
+s782m-4click-gap2-vs-gap1-symmetry,1,number,p G1,0.004199580041995801
+s782m-4click-gap2-vs-gap1-symmetry,2,number,p G1,0.0047995200479952005
+s782m-4click-gap2-vs-gap1-symmetry,0,number,p G3,0.0164983501649835
+s782m-4click-gap2-vs-gap1-symmetry,1,number,p G3,0.018198180181981802
+s782m-4click-gap2-vs-gap1-symmetry,2,number,p G3,0.017998200179982
+s782m-4click-gap2-vs-gap1-symmetry,0,number,p P1,0.0023997600239976003
+s782m-4click-gap2-vs-gap1-symmetry,1,number,p P1,0.0014998500149985001
+s782m-4click-gap2-vs-gap1-symmetry,2,number,p P1,0.0018998100189981002
+s03-pk1-dispersion-vs-duration,0,word,word,NOT_SUPPORTED
+s03-pk1-dispersion-vs-duration,1,word,word,NOT_SUPPORTED
+s03-pk1-dispersion-vs-duration,2,word,word,NOT_SUPPORTED
+s03-pk1-dispersion-vs-duration,0,number,p P1,0.026597340265973404
+s03-pk1-dispersion-vs-duration,1,number,p P1,0.026497350264973504
+s03-pk1-dispersion-vs-duration,2,number,p P1,0.0244975502449755
+s03-pk1-dispersion-vs-duration,0,number,p G3,0.290970902909709
+s03-pk1-dispersion-vs-duration,1,number,p G3,0.29027097290270976
+s03-pk1-dispersion-vs-duration,2,number,p G3,0.2957704229577042
+s03-pk1-dispersion-vs-duration,0,number,p G1,0.3467653234676532
+s03-pk1-dispersion-vs-duration,1,number,p G1,0.3551644835516448
+s03-pk1-dispersion-vs-duration,2,number,p G1,0.35236476352364765
+s01-4click-ici21-vs-dur,0,word,word,NOT_SUPPORTED
+s01-4click-ici21-vs-dur,1,word,word,NOT_SUPPORTED
+s01-4click-ici21-vs-dur,2,word,word,NOT_SUPPORTED
+s01-4click-ici21-vs-dur,0,number,p P1,0.0207979202079792
+s01-4click-ici21-vs-dur,1,number,p P1,0.0188981101889811
+s01-4click-ici21-vs-dur,2,number,p P1,0.0202979702029797
+s01-4click-ici21-vs-dur,0,number,p G3,0.034996500349965
+s01-4click-ici21-vs-dur,1,number,p G3,0.0370962903709629
+s01-4click-ici21-vs-dur,2,number,p G3,0.0382961703829617
+s01-4click-ici21-vs-dur,0,number,p G2,0.12568743125687432
+s01-4click-ici21-vs-dur,1,number,p G2,0.127987201279872
+s01-4click-ici21-vs-dur,2,number,p G2,0.12098790120987901
+s02-final-step-ratio-vs-duration,0,word,word,NOT_SUPPORTED
+s02-final-step-ratio-vs-duration,1,word,word,NOT_SUPPORTED
+s02-final-step-ratio-vs-duration,2,word,word,NOT_SUPPORTED
+s02-final-step-ratio-vs-duration,0,number,p G2,0.0112988701129887
+s02-final-step-ratio-vs-duration,1,number,p G2,0.009999000099990002
+s02-final-step-ratio-vs-duration,2,number,p G2,0.011498850114988501
+s02-final-step-ratio-vs-duration,0,number,p P1,0.000999900009999
+s02-final-step-ratio-vs-duration,1,number,p P1,0.0007999200079992001
+s02-final-step-ratio-vs-duration,2,number,p P1,0.0013998600139986002
+s02-final-step-ratio-vs-duration,0,number,p G1,0.00029997000299970003
+s02-final-step-ratio-vs-duration,1,number,p G1,0.0005999400059994001
+s02-final-step-ratio-vs-duration,2,number,p G1,0.00039996000399960006
+s02-4click-ici3-vs-ici2-ratio,0,word,word,NOT_SUPPORTED
+s02-4click-ici3-vs-ici2-ratio,1,word,word,NOT_SUPPORTED
+s02-4click-ici3-vs-ici2-ratio,2,word,word,NOT_SUPPORTED
+s02-4click-ici3-vs-ici2-ratio,0,number,p G3,0.03799620037996201
+s02-4click-ici3-vs-ici2-ratio,1,number,p G3,0.0397960203979602
+s02-4click-ici3-vs-ici2-ratio,2,number,p G3,0.0372962703729627
+s02-4click-ici3-vs-ici2-ratio,0,number,p G2,0.0037996200379962005
+s02-4click-ici3-vs-ici2-ratio,1,number,p G2,0.0027997200279972004
+s02-4click-ici3-vs-ici2-ratio,2,number,p G2,0.0025997400259974
+s02-4click-ici3-vs-ici2-ratio,0,number,p G1,0.0007999200079992001
+s02-4click-ici3-vs-ici2-ratio,1,number,p G1,0.0010998900109989002
+s02-4click-ici3-vs-ici2-ratio,2,number,p G1,0.0010998900109989002
+s02-4click-ici2-vs-ici1-ratio,0,word,word,NOT_SUPPORTED
+s02-4click-ici2-vs-ici1-ratio,1,word,word,NOT_SUPPORTED
+s02-4click-ici2-vs-ici1-ratio,2,word,word,NOT_SUPPORTED
+s02-4click-ici2-vs-ici1-ratio,0,number,p G2,0.0053994600539946005
+s02-4click-ici2-vs-ici1-ratio,1,number,p G2,0.0038996100389961006
+s02-4click-ici2-vs-ici1-ratio,2,number,p G2,0.0040995900409959
+s02-4click-ici2-vs-ici1-ratio,0,number,p P1,9.999000099990002e-05
+s02-4click-ici2-vs-ici1-ratio,1,number,p P1,9.999000099990002e-05
+s02-4click-ici2-vs-ici1-ratio,2,number,p P1,9.999000099990002e-05
+s02-4click-ici2-vs-ici1-ratio,0,number,p G1,9.999000099990002e-05
+s02-4click-ici2-vs-ici1-ratio,1,number,p G1,9.999000099990002e-05
+s02-4click-ici2-vs-ici1-ratio,2,number,p G1,9.999000099990002e-05
+s782m-5click-ici4-vs-ici3-ratio,0,word,word,NOT_SUPPORTED
+s782m-5click-ici4-vs-ici3-ratio,1,word,word,NOT_SUPPORTED
+s782m-5click-ici4-vs-ici3-ratio,2,word,word,NOT_SUPPORTED
+s782m-5click-ici4-vs-ici3-ratio,0,number,p G3,0.034096590340965904
+s782m-5click-ici4-vs-ici3-ratio,1,number,p G3,0.030296970302969704
+s782m-5click-ici4-vs-ici3-ratio,2,number,p G3,0.0273972602739726
+s782m-5click-ici4-vs-ici3-ratio,0,number,p G1,0.004399560043995601
+s782m-5click-ici4-vs-ici3-ratio,1,number,p G1,0.0030996900309969004
+s782m-5click-ici4-vs-ici3-ratio,2,number,p G1,0.004299570042995701
+s782m-5click-ici4-vs-ici3-ratio,0,number,p P1,9.999000099990002e-05
+s782m-5click-ici4-vs-ici3-ratio,1,number,p P1,9.999000099990002e-05
+s782m-5click-ici4-vs-ici3-ratio,2,number,p P1,9.999000099990002e-05
+pace-company,0,word,word,True
+pace-company,1,word,word,True
+pace-company,2,word,word,True
+pace-company,0,number,"one-sided p, main pairs",0.0003
+pace-company,1,number,"one-sided p, main pairs",0.0006
+pace-company,2,number,"one-sided p, main pairs",0.0008
+s01-113-gap1-vs-gap2-symmetry,0,word,word,EXPLORATORY_SIGNAL
+s01-113-gap1-vs-gap2-symmetry,1,word,word,EXPLORATORY_SIGNAL
+s01-113-gap1-vs-gap2-symmetry,2,word,word,EXPLORATORY_SIGNAL
+s01-113-gap1-vs-gap2-symmetry,0,number,p G2,0.006799320067993201
+s01-113-gap1-vs-gap2-symmetry,1,number,p G2,0.007599240075992401
+s01-113-gap1-vs-gap2-symmetry,2,number,p G2,0.0086991300869913
+s01-113-gap1-vs-gap2-symmetry,0,number,p G1,0.0017998200179982
+s01-113-gap1-vs-gap2-symmetry,1,number,p G1,0.0017998200179982
+s01-113-gap1-vs-gap2-symmetry,2,number,p G1,0.0014998500149985001
+s01-113-gap1-vs-gap2-symmetry,0,number,p G4,0.00039996000399960006
+s01-113-gap1-vs-gap2-symmetry,1,number,p G4,0.00029997000299970003
+s01-113-gap1-vs-gap2-symmetry,2,number,p G4,0.00029997000299970003
+s782m-4click-ici21-vs-dur,0,word,word,NOT_SUPPORTED
+s782m-4click-ici21-vs-dur,1,word,word,NOT_SUPPORTED
+s782m-4click-ici21-vs-dur,2,word,word,NOT_SUPPORTED
+s782m-4click-ici21-vs-dur,0,number,p G4,0.019098090190980903
+s782m-4click-ici21-vs-dur,1,number,p G4,0.019098090190980903
+s782m-4click-ici21-vs-dur,2,number,p G4,0.0202979702029797
+s782m-4click-ici21-vs-dur,0,number,p G3,0.16108389161083891
+s782m-4click-ici21-vs-dur,1,number,p G3,0.16178382161783822
+s782m-4click-ici21-vs-dur,2,number,p G3,0.15978402159784022
+s782m-4click-ici21-vs-dur,0,number,p G1,0.5053494650534947
+s782m-4click-ici21-vs-dur,1,number,p G1,0.5156484351564844
+s782m-4click-ici21-vs-dur,2,number,p G1,0.5249475052494751
+s02-7click-edge-vs-interior-ratio,0,word,word,NOT_SUPPORTED
+s02-7click-edge-vs-interior-ratio,1,word,word,NOT_SUPPORTED
+s02-7click-edge-vs-interior-ratio,2,word,word,NOT_SUPPORTED
+s02-7click-edge-vs-interior-ratio,0,number,p G1,0.2233776622337766
+s02-7click-edge-vs-interior-ratio,1,number,p G1,0.22257774222577742
+s02-7click-edge-vs-interior-ratio,2,number,p G1,0.22187781221877811
+s02-7click-edge-vs-interior-ratio,0,number,p G2,0.006799320067993201
+s02-7click-edge-vs-interior-ratio,1,number,p G2,0.0071992800719928
+s02-7click-edge-vs-interior-ratio,2,number,p G2,0.0064993500649935
+s02-7click-edge-vs-interior-ratio,0,number,p G3,0.004399560043995601
+s02-7click-edge-vs-interior-ratio,1,number,p G3,0.006899310068993101
+s02-7click-edge-vs-interior-ratio,2,number,p G3,0.005099490050994901
+s782m-ici-iqr-vs-nclicks,0,word,word,NOT_SUPPORTED
+s782m-ici-iqr-vs-nclicks,1,word,word,NOT_SUPPORTED
+s782m-ici-iqr-vs-nclicks,2,word,word,NOT_SUPPORTED
+s782m-ici-iqr-vs-nclicks,0,number,p G2,0.012098790120987902
+s782m-ici-iqr-vs-nclicks,1,number,p G2,0.013298670132986702
+s782m-ici-iqr-vs-nclicks,2,number,p G2,0.010998900109989001
+s782m-ici-iqr-vs-nclicks,0,number,p P1,9.999000099990002e-05
+s782m-ici-iqr-vs-nclicks,1,number,p P1,9.999000099990002e-05
+s782m-ici-iqr-vs-nclicks,2,number,p P1,9.999000099990002e-05
+s782m-ici-iqr-vs-nclicks,0,number,p G1,9.999000099990002e-05
+s782m-ici-iqr-vs-nclicks,1,number,p G1,9.999000099990002e-05
+s782m-ici-iqr-vs-nclicks,2,number,p G1,9.999000099990002e-05
+cross-ocean-coda-duration-cv,0,word,word,COHERENT_TEMPO_SCALING
+cross-ocean-coda-duration-cv,1,word,word,COHERENT_TEMPO_SCALING
+cross-ocean-coda-duration-cv,2,word,word,COHERENT_TEMPO_SCALING
+cross-ocean-coda-duration-cv,0,number,"p against slope -0.5, S02",9.999000099990002e-05
+cross-ocean-coda-duration-cv,1,number,"p against slope -0.5, S02",9.999000099990002e-05
+cross-ocean-coda-duration-cv,2,number,"p against slope -0.5, S02",9.999000099990002e-05
+s19a-turn-partner-last-ici-vs-response-latency,0,word,word,NOT_SUPPORTED
+s19a-turn-partner-last-ici-vs-response-latency,1,word,word,NOT_SUPPORTED
+s19a-turn-partner-last-ici-vs-response-latency,2,word,word,NOT_SUPPORTED
+s19a-turn-partner-last-ici-vs-response-latency,0,number,p G3,0.0033996600339966003
+s19a-turn-partner-last-ici-vs-response-latency,1,number,p G3,0.0034996500349965005
+s19a-turn-partner-last-ici-vs-response-latency,2,number,p G3,0.0037996200379962005
+s19a-turn-partner-last-ici-vs-response-latency,0,number,p P1,0.025697430256974303
+s19a-turn-partner-last-ici-vs-response-latency,1,number,p P1,0.024797520247975203
+s19a-turn-partner-last-ici-vs-response-latency,2,number,p P1,0.025297470252974703
+s19a-turn-partner-last-ici-vs-response-latency,0,number,p G2,0.027197280271972803
+s19a-turn-partner-last-ici-vs-response-latency,1,number,p G2,0.027097290270972903
+s19a-turn-partner-last-ici-vs-response-latency,2,number,p G2,0.026797320267973202
+s01-5r1-ici41-vs-dur,0,word,word,NOT_SUPPORTED
+s01-5r1-ici41-vs-dur,1,word,word,NOT_SUPPORTED
+s01-5r1-ici41-vs-dur,2,word,word,NOT_SUPPORTED
+s01-5r1-ici41-vs-dur,0,number,p P1,0.009499050094990502
+s01-5r1-ici41-vs-dur,1,number,p P1,0.0086991300869913
+s01-5r1-ici41-vs-dur,2,number,p P1,0.0082991700829917
+s01-5r1-ici41-vs-dur,0,number,p G2,0.0143985601439856
+s01-5r1-ici41-vs-dur,1,number,p G2,0.015998400159984
+s01-5r1-ici41-vs-dur,2,number,p G2,0.0150984901509849
+s01-5r1-ici41-vs-dur,0,number,p G1,9.999000099990002e-05
+s01-5r1-ici41-vs-dur,1,number,p G1,9.999000099990002e-05
+s01-5r1-ici41-vs-dur,2,number,p G1,9.999000099990002e-05
+echo-dependence,0,word,word,True
+echo-dependence,1,word,word,False
+echo-dependence,2,word,word,True
+echo-dependence,0,number,"mean excess, first half",0.009766
+echo-dependence,1,number,"mean excess, first half",0.000000
+echo-dependence,2,number,"mean excess, first half",0.005046
+echo-dependence,0,number,"mean excess, repeat half",0.007446
+echo-dependence,1,number,"mean excess, repeat half",0.007446
+echo-dependence,2,number,"mean excess, repeat half",0.002563
+s02-6click-ici32-vs-dur,0,word,word,NOT_SUPPORTED
+s02-6click-ici32-vs-dur,1,word,word,NOT_SUPPORTED
+s02-6click-ici32-vs-dur,2,word,word,NOT_SUPPORTED
+s02-6click-ici32-vs-dur,0,number,p G1,0.0105989401059894
+s02-6click-ici32-vs-dur,1,number,p G1,0.011398860113988602
+s02-6click-ici32-vs-dur,2,number,p G1,0.010798920107989201
+s02-6click-ici32-vs-dur,0,number,p G3,0.013798620137986202
+s02-6click-ici32-vs-dur,1,number,p G3,0.014698530146985302
+s02-6click-ici32-vs-dur,2,number,p G3,0.013298670132986702
+s02-6click-ici32-vs-dur,0,number,p P1,0.015198480151984802
+s02-6click-ici32-vs-dur,1,number,p P1,0.012998700129987
+s02-6click-ici32-vs-dur,2,number,p P1,0.0160983901609839
+s02-5click-cv-vs-duration,0,word,word,NOT_SUPPORTED
+s02-5click-cv-vs-duration,1,word,word,NOT_SUPPORTED
+s02-5click-cv-vs-duration,2,word,word,NOT_SUPPORTED
+s02-5click-cv-vs-duration,0,number,p G1,0.0004999500049995
+s02-5click-cv-vs-duration,1,number,p G1,0.0008999100089991
+s02-5click-cv-vs-duration,2,number,p G1,0.0012998700129987
+s02-5click-cv-vs-duration,0,number,p P1,9.999000099990002e-05
+s02-5click-cv-vs-duration,1,number,p P1,9.999000099990002e-05
+s02-5click-cv-vs-duration,2,number,p P1,9.999000099990002e-05
+s02-5click-cv-vs-duration,0,number,p G3,9.999000099990002e-05
+s02-5click-cv-vs-duration,1,number,p G3,9.999000099990002e-05
+s02-5click-cv-vs-duration,2,number,p G3,9.999000099990002e-05
+s01-5click-cv-vs-duration,0,word,word,NOT_SUPPORTED
+s01-5click-cv-vs-duration,1,word,word,NOT_SUPPORTED
+s01-5click-cv-vs-duration,2,word,word,NOT_SUPPORTED
+s01-5click-cv-vs-duration,0,number,p G2,0.07129287071292871
+s01-5click-cv-vs-duration,1,number,p G2,0.06979302069793021
+s01-5click-cv-vs-duration,2,number,p G2,0.0643935606439356
+s01-5click-cv-vs-duration,0,number,p G4,0.004299570042995701
+s01-5click-cv-vs-duration,1,number,p G4,0.003999600039996
+s01-5click-cv-vs-duration,2,number,p G4,0.0036996300369963003
+s01-5click-cv-vs-duration,0,number,p P1,9.999000099990002e-05
+s01-5click-cv-vs-duration,1,number,p P1,9.999000099990002e-05
+s01-5click-cv-vs-duration,2,number,p P1,9.999000099990002e-05
+s01-5r1-edge-vs-interior-ratio,0,word,word,NOT_SUPPORTED
+s01-5r1-edge-vs-interior-ratio,1,word,word,NOT_SUPPORTED
+s01-5r1-edge-vs-interior-ratio,2,word,word,NOT_SUPPORTED
+s01-5r1-edge-vs-interior-ratio,0,number,p G3,0.025297470252974703
+s01-5r1-edge-vs-interior-ratio,1,number,p G3,0.025197480251974803
+s01-5r1-edge-vs-interior-ratio,2,number,p G3,0.024897510248975102
+s01-5r1-edge-vs-interior-ratio,0,number,p P1,0.08149185081491851
+s01-5r1-edge-vs-interior-ratio,1,number,p P1,0.08249175082491751
+s01-5r1-edge-vs-interior-ratio,2,number,p P1,0.0842915708429157
+s01-5r1-edge-vs-interior-ratio,0,number,p G4,0.08439156084391561
+s01-5r1-edge-vs-interior-ratio,1,number,p G4,0.0811918808119188
+s01-5r1-edge-vs-interior-ratio,2,number,p G4,0.08689131086891311
+s02-8click-cv-vs-duration,0,word,word,NOT_SUPPORTED
+s02-8click-cv-vs-duration,1,word,word,NOT_SUPPORTED
+s02-8click-cv-vs-duration,2,word,word,NOT_SUPPORTED
+s02-8click-cv-vs-duration,0,number,p P1,0.0024997500249975004
+s02-8click-cv-vs-duration,1,number,p P1,0.0016998300169983002
+s02-8click-cv-vs-duration,2,number,p P1,0.0015998400159984002
+s02-8click-cv-vs-duration,0,number,p G3,9.999000099990002e-05
+s02-8click-cv-vs-duration,1,number,p G3,9.999000099990002e-05
+s02-8click-cv-vs-duration,2,number,p G3,9.999000099990002e-05
+s02-8click-cv-vs-duration,0,number,p G1,0.0395960403959604
+s02-8click-cv-vs-duration,1,number,p G1,0.036396360363963605
+s02-8click-cv-vs-duration,2,number,p G1,0.0428957104289571
+shared-track,0,word,word,True
+shared-track,1,word,word,True
+shared-track,2,word,word,True
+shared-track,0,number,"further cases excluded, of the witnesses",23
+shared-track,1,number,"further cases excluded, of the witnesses",21
+shared-track,2,number,"further cases excluded, of the witnesses",24
+s02-6click-ici3-vs-ici2-ratio,0,word,word,NOT_SUPPORTED
+s02-6click-ici3-vs-ici2-ratio,1,word,word,NOT_SUPPORTED
+s02-6click-ici3-vs-ici2-ratio,2,word,word,NOT_SUPPORTED
+s02-6click-ici3-vs-ici2-ratio,0,number,p G2,0.0058994100589941
+s02-6click-ici3-vs-ici2-ratio,1,number,p G2,0.005699430056994301
+s02-6click-ici3-vs-ici2-ratio,2,number,p G2,0.007099290070992901
+s02-6click-ici3-vs-ici2-ratio,0,number,p G1,0.0024997500249975004
+s02-6click-ici3-vs-ici2-ratio,1,number,p G1,0.0029997000299970002
+s02-6click-ici3-vs-ici2-ratio,2,number,p G1,0.0017998200179982
+s02-6click-ici3-vs-ici2-ratio,0,number,p P1,9.999000099990002e-05
+s02-6click-ici3-vs-ici2-ratio,1,number,p P1,9.999000099990002e-05
+s02-6click-ici3-vs-ici2-ratio,2,number,p P1,9.999000099990002e-05
+s01-113-cv-vs-duration,0,word,word,NOT_SUPPORTED
+s01-113-cv-vs-duration,1,word,word,NOT_SUPPORTED
+s01-113-cv-vs-duration,2,word,word,NOT_SUPPORTED
+s01-113-cv-vs-duration,0,number,p G2,0.012598740125987402
+s01-113-cv-vs-duration,1,number,p G2,0.010498950104989501
+s01-113-cv-vs-duration,2,number,p G2,0.012898710128987101
+s01-113-cv-vs-duration,0,number,p G4,0.0059994000599940004
+s01-113-cv-vs-duration,1,number,p G4,0.006099390060993901
+s01-113-cv-vs-duration,2,number,p G4,0.008799120087991202
+s01-113-cv-vs-duration,0,number,p P1,9.999000099990002e-05
+s01-113-cv-vs-duration,1,number,p P1,9.999000099990002e-05
+s01-113-cv-vs-duration,2,number,p P1,9.999000099990002e-05

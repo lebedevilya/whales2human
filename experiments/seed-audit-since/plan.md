@@ -82,3 +82,13 @@ After the study list was counted and three studies were run once to test the run
 * **Reproduction, as coded.** The rule was written in `tally.py` while stage 1 ran. A committed file counts as reached if any one command of the study reaches it. In JSON files the keys that both have are compared, without keys that name a time, date, path, version or checksum.
 * **Missing libraries.** Only numpy and scipy are installed, and nothing may be downloaded. Studies that need pandas, sklearn, soundfile, openpyxl, xlrd or rdata are `error` or `input missing`.
 * **Folder layout.** A command that expects an input under another folder layout or name than `INPUTS` has is `input missing`, also when we hold the table.
+
+## Note of 3 January 2027, with the reading, before stage 2
+
+Stage 1 had been seen for these studies, so the first two points are rules settled after results of `K = 1, 2` and before any other set. The result page says what the other reading would give.
+
+* **A demand for the published seeded counts is no deciding number.** A condition that only asks a program to give its own published counts of a seeded simulation again (`shared-track`: 221 exclusions and 23 witnesses) fails under any other draw by construction. It is not read as a limit of the rule, and it is named.
+* **Verdict not run.** If the command that produces the deciding numbers did not run here (over 60 s, or an input that we lack), the study is `verdict not run`, whatever its other commands did. It is not counted as compared.
+* **No printed word.** Where a program prints no verdict word, the word is whether every listed number of the rule is met (`where` is `all` in `reading.csv`).
+* **How the batch studies were read.** Many studies share one rule: supported if five cells have enough units, one sign and `p < .01`. For these a small script outside the repository took the cells from the `K = 0` result file and listed up to three p values, first those that can turn the word, then those nearest .01. Their rule and their page were checked by a search.
+* **Earlier notes.** The theory pages of the read studies were searched for a withdrawal, a qualification or a check with other seeds.

@@ -171,10 +171,14 @@ def values(work):
         block, n = found[0]
         for k in sorted(block["passes"], key=int):
             run = block["passes"][k][n]
-            try:
-                v = read(run, r["where"])
-            except (ValueError, KeyError, IndexError):
-                v = None
+            if r["where"] == "all":  # a program that prints no word: the word is whether every number of the rule is met
+                numbers = [x for x in rows_of("reading.csv") if x["study"] == r["study"] and x["kind"] == "number"]
+                v = all(side(x, str(read(block["passes"][k][n], x["where"]))) for x in numbers)
+            else:
+                try:
+                    v = read(run, r["where"])
+                except (ValueError, KeyError, IndexError):
+                    v = None
             rows.append(dict(study=r["study"], seeds=k, kind=r["kind"], name=r["name"], value="" if v is None else str(v)))
     put("values.csv", ["study", "seeds", "kind", "name", "value"], rows)
     for study, why in triggers(rows).items():
@@ -223,6 +227,8 @@ def answer():
         row = dict(study=study, result="holds", other_sets=2, other_words=0, other_sides=0, many_draws=more.get(study, {}).get("outcome", ""))
         if "not reproduced" in kind:
             row["result"] = "not reproduced"
+        elif "verdict not run" in kind:
+            row["result"] = "verdict not run"
         elif "no draw" in kind:
             row["result"] = "no draw in the rule"
         elif "decides nothing" in kind:
@@ -256,7 +262,7 @@ def shares(classes, results):
     for f in sorted(new):
         if f.endswith(".py") and f in who and who[f] != "Ilya Lebedev":
             author.setdefault(f.split("/")[1], who[f])
-    unjudged = {c["study"] for c in classes if c["result"] == "not reproduced"}
+    unjudged = {c["study"] for c in classes if c["result"] in ("not reproduced", "verdict not run")}
     compared = [s for s, r in results.items() if r["state"] == "compared" and r["reproduced"] != "no" and s not in unjudged]
     moved = [s for s in compared if results[s]["moved"]]
     read = {c["study"]: c for c in classes if c["study"] in moved}

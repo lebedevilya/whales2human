@@ -1,0 +1,122 @@
+study,kind,program,args,name,where,op,limit,type,draws,width,turns,note,page
+s02-5click-ici32-vs-dur,word,experiments/s02-5click-ici32-vs-dur/score.py,,word,s02-5click-ici32-vs-dur.json::verdict,,,,,,,"NOT_SUPPORTED; fixed or second failed conditions: 0 fixed, 3 p over limit",theories/failed/s02-5click-ici32-vs-dur.md
+s02-5click-ici32-vs-dur,number,experiments/s02-5click-ici32-vs-dur/score.py,,p G4,s02-5click-ici32-vs-dur.json::specs.G4.p_val,<,0.01,p,10000,,no,,theories/failed/s02-5click-ici32-vs-dur.md
+s02-5click-ici32-vs-dur,number,experiments/s02-5click-ici32-vs-dur/score.py,,p G3,s02-5click-ici32-vs-dur.json::specs.G3.p_val,<,0.01,p,10000,,no,,theories/failed/s02-5click-ici32-vs-dur.md
+s02-5click-ici32-vs-dur,number,experiments/s02-5click-ici32-vs-dur/score.py,,p G1,s02-5click-ici32-vs-dur.json::specs.G1.p_val,<,0.01,p,10000,,no,,theories/failed/s02-5click-ici32-vs-dur.md
+short-long-motifs,word,score.py,,word,reproduced.json::gate,,,,,,,gate failed: the model loses to the pace baselines by fixed numbers,theories/failed/short-long-motifs.md
+short-long-motifs,number,score.py,,gain over shuffled copies (bits),reproduced.json::primary.comparisons.shuffled.gain_bits,>=,0.10,other,16,,no,,theories/failed/short-long-motifs.md
+count-bursts,decides nothing,,,,,,,,,,,the prediction is ruled by exact moments; the moved flag compares a seeded simulation with its published rounded value,theories/current/count-bursts.md
+s01-5r1-cv-vs-duration,word,experiments/s01-5r1-cv-vs-duration/score.py,,word,s01-5r1-cv-vs-duration.json::verdict,,,,,,,"NOT_SUPPORTED; fixed or second failed conditions: 0 fixed, 3 p over limit",theories/failed/s01-5r1-cv-vs-duration.md
+s01-5r1-cv-vs-duration,number,experiments/s01-5r1-cv-vs-duration/score.py,,p G4,s01-5r1-cv-vs-duration.json::specs.G4.p_val,<,0.01,p,10000,,no,,theories/failed/s01-5r1-cv-vs-duration.md
+s01-5r1-cv-vs-duration,number,experiments/s01-5r1-cv-vs-duration/score.py,,p G1,s01-5r1-cv-vs-duration.json::specs.G1.p_val,<,0.01,p,10000,,no,,theories/failed/s01-5r1-cv-vs-duration.md
+s01-5r1-cv-vs-duration,number,experiments/s01-5r1-cv-vs-duration/score.py,,p G2,s01-5r1-cv-vs-duration.json::specs.G2.p_val,<,0.01,p,10000,,no,,theories/failed/s01-5r1-cv-vs-duration.md
+s09-iff-rival-size,word,iff_rival.py,,word,summary.json::arm1_yield.verdict,,,,,,,both arms failed,theories/failed/s09-iff-rival-size.md
+s09-iff-rival-size,word,iff_rival.py,,word arm 2,summary.json::arm2_did.verdict,,,,,,,,theories/failed/s09-iff-rival-size.md
+s09-iff-rival-size,number,iff_rival.py,,"one-sided p, arm 1",summary.json::arm1_yield.p_perm_1s,<,0.05,p,10000,,no,,theories/failed/s09-iff-rival-size.md
+s09-iff-rival-size,number,iff_rival.py,,"p of the gap, arm 2",summary.json::arm2_did.p_sign_gap,<,0.05,p,10000,,no,,theories/failed/s09-iff-rival-size.md
+s782m-5click-edge-vs-interior,word,experiments/s782m-5click-edge-vs-interior/score.py,,word,s782m-5click-edge-vs-interior.json::verdict,,,,,,,NOT_SUPPORTED,theories/failed/s782m-5click-edge-vs-interior.md
+s782m-5click-edge-vs-interior,number,experiments/s782m-5click-edge-vs-interior/score.py,,p G3,s782m-5click-edge-vs-interior.json::specs.G3.p_val,<,0.01,p,10000,,yes,,theories/failed/s782m-5click-edge-vs-interior.md
+s782m-5click-edge-vs-interior,number,experiments/s782m-5click-edge-vs-interior/score.py,,p G1,s782m-5click-edge-vs-interior.json::specs.G1.p_val,<,0.01,p,10000,,no,,theories/failed/s782m-5click-edge-vs-interior.md
+s782m-5click-edge-vs-interior,number,experiments/s782m-5click-edge-vs-interior/score.py,,p P1,s782m-5click-edge-vs-interior.json::specs.P1.p_val,<,0.01,p,10000,,no,,theories/failed/s782m-5click-edge-vs-interior.md
+track-gap,decides nothing,,,,,,,,,,,a forecast check written after the score; its moved numbers are lower limits that stay above zero in every set,experiments/track-gap/README.md
+s19a-same-vs-cross-caller-nclicks-lag1,word,experiments/s19a-same-vs-cross-caller-nclicks-lag1/score.py,,word,t4169.json::verdict,,,,,,,"NOT_SUPPORTED; fixed or second failed conditions: 1 fixed, 1 p over limit",theories/failed/s19a-same-vs-cross-caller-nclicks-lag1.md
+s19a-same-vs-cross-caller-nclicks-lag1,number,experiments/s19a-same-vs-cross-caller-nclicks-lag1/score.py,,p G3,t4169.json::results.G3.p_val,<,0.01,p,10000,,no,,theories/failed/s19a-same-vs-cross-caller-nclicks-lag1.md
+s19a-same-vs-cross-caller-nclicks-lag1,number,experiments/s19a-same-vs-cross-caller-nclicks-lag1/score.py,,p G4,t4169.json::results.G4.p_val,<,0.01,p,10000,,no,,theories/failed/s19a-same-vs-cross-caller-nclicks-lag1.md
+s19a-same-vs-cross-caller-nclicks-lag1,number,experiments/s19a-same-vs-cross-caller-nclicks-lag1/score.py,,p G2,t4169.json::results.G2.p_val,<,0.01,p,10000,,no,,theories/failed/s19a-same-vs-cross-caller-nclicks-lag1.md
+s782m-4click-gap2-vs-gap1-symmetry,word,experiments/s782m-4click-gap2-vs-gap1-symmetry/score.py,,word,t4189.json::verdict,,,,,,,"NOT_SUPPORTED; fixed or second failed conditions: 1 fixed, 2 p over limit",theories/failed/s782m-4click-gap2-vs-gap1-symmetry.md
+s782m-4click-gap2-vs-gap1-symmetry,number,experiments/s782m-4click-gap2-vs-gap1-symmetry/score.py,,p G1,t4189.json::results.G1.p_val,<,0.01,p,10000,,no,,theories/failed/s782m-4click-gap2-vs-gap1-symmetry.md
+s782m-4click-gap2-vs-gap1-symmetry,number,experiments/s782m-4click-gap2-vs-gap1-symmetry/score.py,,p G3,t4189.json::results.G3.p_val,<,0.01,p,10000,,no,,theories/failed/s782m-4click-gap2-vs-gap1-symmetry.md
+s782m-4click-gap2-vs-gap1-symmetry,number,experiments/s782m-4click-gap2-vs-gap1-symmetry/score.py,,p P1,t4189.json::results.P1.p_val,<,0.01,p,10000,,no,,theories/failed/s782m-4click-gap2-vs-gap1-symmetry.md
+s03-pk1-dispersion-vs-duration,word,experiments/s03-pk1-dispersion-vs-duration/score.py,,word,t4108.json::verdict,,,,,,,"NOT_SUPPORTED; fixed or second failed conditions: 0 fixed, 5 p over limit",theories/failed/s03-pk1-dispersion-vs-duration.md
+s03-pk1-dispersion-vs-duration,number,experiments/s03-pk1-dispersion-vs-duration/score.py,,p P1,t4108.json::results.P1.p_val,<,0.01,p,10000,,no,,theories/failed/s03-pk1-dispersion-vs-duration.md
+s03-pk1-dispersion-vs-duration,number,experiments/s03-pk1-dispersion-vs-duration/score.py,,p G3,t4108.json::results.G3.p_val,<,0.01,p,10000,,no,,theories/failed/s03-pk1-dispersion-vs-duration.md
+s03-pk1-dispersion-vs-duration,number,experiments/s03-pk1-dispersion-vs-duration/score.py,,p G1,t4108.json::results.G1.p_val,<,0.01,p,10000,,no,,theories/failed/s03-pk1-dispersion-vs-duration.md
+s01-4click-ici21-vs-dur,word,experiments/s01-4click-ici21-vs-dur/score.py,,word,s01-4click-ici21-vs-dur.json::verdict,,,,,,,"NOT_SUPPORTED; fixed or second failed conditions: 1 fixed, 5 p over limit",theories/failed/s01-4click-ici21-vs-dur.md
+s01-4click-ici21-vs-dur,number,experiments/s01-4click-ici21-vs-dur/score.py,,p P1,s01-4click-ici21-vs-dur.json::specs.P1.p_val,<,0.01,p,10000,,no,,theories/failed/s01-4click-ici21-vs-dur.md
+s01-4click-ici21-vs-dur,number,experiments/s01-4click-ici21-vs-dur/score.py,,p G3,s01-4click-ici21-vs-dur.json::specs.G3.p_val,<,0.01,p,10000,,no,,theories/failed/s01-4click-ici21-vs-dur.md
+s01-4click-ici21-vs-dur,number,experiments/s01-4click-ici21-vs-dur/score.py,,p G2,s01-4click-ici21-vs-dur.json::specs.G2.p_val,<,0.01,p,10000,,no,,theories/failed/s01-4click-ici21-vs-dur.md
+hear_who_residual.py,decides nothing,,,,,,,,,,,"inconclusive by a fixed count (29 decided codas, 30 needed); the moved p is a check beside the gate",experiments/README.md
+s02-final-step-ratio-vs-duration,word,experiments/s02-final-step-ratio-vs-duration/score.py,,word,t4188.json::verdict,,,,,,,"NOT_SUPPORTED; fixed or second failed conditions: 2 fixed, 3 p over limit",theories/failed/s02-final-step-ratio-vs-duration.md
+s02-final-step-ratio-vs-duration,number,experiments/s02-final-step-ratio-vs-duration/score.py,,p G2,t4188.json::results.G2.p_val,<,0.01,p,10000,,no,,theories/failed/s02-final-step-ratio-vs-duration.md
+s02-final-step-ratio-vs-duration,number,experiments/s02-final-step-ratio-vs-duration/score.py,,p P1,t4188.json::results.P1.p_val,<,0.01,p,10000,,no,,theories/failed/s02-final-step-ratio-vs-duration.md
+s02-final-step-ratio-vs-duration,number,experiments/s02-final-step-ratio-vs-duration/score.py,,p G1,t4188.json::results.G1.p_val,<,0.01,p,10000,,no,,theories/failed/s02-final-step-ratio-vs-duration.md
+s02-4click-ici3-vs-ici2-ratio,word,experiments/s02-4click-ici3-vs-ici2-ratio/score.py,,word,s02-4click-ici3-vs-ici2-ratio.json::verdict,,,,,,,NOT_SUPPORTED,theories/failed/s02-4click-ici3-vs-ici2-ratio.md
+s02-4click-ici3-vs-ici2-ratio,number,experiments/s02-4click-ici3-vs-ici2-ratio/score.py,,p G3,s02-4click-ici3-vs-ici2-ratio.json::specs.G3.p_val,<,0.01,p,10000,,yes,,theories/failed/s02-4click-ici3-vs-ici2-ratio.md
+s02-4click-ici3-vs-ici2-ratio,number,experiments/s02-4click-ici3-vs-ici2-ratio/score.py,,p G2,s02-4click-ici3-vs-ici2-ratio.json::specs.G2.p_val,<,0.01,p,10000,,no,,theories/failed/s02-4click-ici3-vs-ici2-ratio.md
+s02-4click-ici3-vs-ici2-ratio,number,experiments/s02-4click-ici3-vs-ici2-ratio/score.py,,p G1,s02-4click-ici3-vs-ici2-ratio.json::specs.G1.p_val,<,0.01,p,10000,,no,,theories/failed/s02-4click-ici3-vs-ici2-ratio.md
+near-follower,verdict not run,,,,,,,,,,,the trial that opens or shuts the gate takes more than 60 s; only counts and a known-answer check ran,experiments/near-follower/README.md
+s02-4click-ici2-vs-ici1-ratio,word,experiments/s02-4click-ici2-vs-ici1-ratio/score.py,,word,s02-4click-ici2-vs-ici1-ratio.json::verdict,,,,,,,"NOT_SUPPORTED; fixed or second failed conditions: 0 fixed, 2 p over limit",theories/failed/s02-4click-ici2-vs-ici1-ratio.md
+s02-4click-ici2-vs-ici1-ratio,number,experiments/s02-4click-ici2-vs-ici1-ratio/score.py,,p G2,s02-4click-ici2-vs-ici1-ratio.json::specs.G2.p_val,<,0.01,p,10000,,no,,theories/failed/s02-4click-ici2-vs-ici1-ratio.md
+s02-4click-ici2-vs-ici1-ratio,number,experiments/s02-4click-ici2-vs-ici1-ratio/score.py,,p P1,s02-4click-ici2-vs-ici1-ratio.json::specs.P1.p_val,<,0.01,p,10000,,no,,theories/failed/s02-4click-ici2-vs-ici1-ratio.md
+s02-4click-ici2-vs-ici1-ratio,number,experiments/s02-4click-ici2-vs-ici1-ratio/score.py,,p G1,s02-4click-ici2-vs-ici1-ratio.json::specs.G1.p_val,<,0.01,p,10000,,no,,theories/failed/s02-4click-ici2-vs-ici1-ratio.md
+s782m-5click-ici4-vs-ici3-ratio,word,experiments/s782m-5click-ici4-vs-ici3-ratio/score.py,,word,s782m-5click-ici4-vs-ici3-ratio.json::verdict,,,,,,,NOT_SUPPORTED,theories/failed/s782m-5click-ici4-vs-ici3-ratio.md
+s782m-5click-ici4-vs-ici3-ratio,number,experiments/s782m-5click-ici4-vs-ici3-ratio/score.py,,p G3,s782m-5click-ici4-vs-ici3-ratio.json::specs.G3.p_val,<,0.01,p,10000,,yes,,theories/failed/s782m-5click-ici4-vs-ici3-ratio.md
+s782m-5click-ici4-vs-ici3-ratio,number,experiments/s782m-5click-ici4-vs-ici3-ratio/score.py,,p G1,s782m-5click-ici4-vs-ici3-ratio.json::specs.G1.p_val,<,0.01,p,10000,,no,,theories/failed/s782m-5click-ici4-vs-ici3-ratio.md
+s782m-5click-ici4-vs-ici3-ratio,number,experiments/s782m-5click-ici4-vs-ici3-ratio/score.py,,p P1,s782m-5click-ici4-vs-ici3-ratio.json::specs.P1.p_val,<,0.01,p,10000,,no,,theories/failed/s782m-5click-ici4-vs-ici3-ratio.md
+pace-company,word,score.py,--score,word,all,,,,,,,holds,theories/failed/pace-company.md
+pace-company,number,score.py,--score,"one-sided p, main pairs",re:MAIN two clicks apart or more:.*?one-sided p (\d\.\d+),<,0.05,p,10000,,yes,,theories/failed/pace-company.md
+coda-bout-tempo-drift,decides nothing,,,,,,,,,,,"not supported by a fixed effect size (.012, at least .03 needed) and by sign tests; the moved permutation p decides nothing",theories/failed/coda-bout-tempo-drift.md
+s01-113-gap1-vs-gap2-symmetry,word,experiments/s01-113-gap1-vs-gap2-symmetry/score.py,,word,t4180.json::verdict,,,,,,,EXPLORATORY_SIGNAL,theories/current/s01-113-gap1-vs-gap2-symmetry.md
+s01-113-gap1-vs-gap2-symmetry,number,experiments/s01-113-gap1-vs-gap2-symmetry/score.py,,p G2,t4180.json::results.G2.p_val,<,0.01,p,10000,,yes,,theories/current/s01-113-gap1-vs-gap2-symmetry.md
+s01-113-gap1-vs-gap2-symmetry,number,experiments/s01-113-gap1-vs-gap2-symmetry/score.py,,p G1,t4180.json::results.G1.p_val,<,0.01,p,10000,,yes,,theories/current/s01-113-gap1-vs-gap2-symmetry.md
+s01-113-gap1-vs-gap2-symmetry,number,experiments/s01-113-gap1-vs-gap2-symmetry/score.py,,p G4,t4180.json::results.G4.p_val,<,0.01,p,10000,,yes,,theories/current/s01-113-gap1-vs-gap2-symmetry.md
+s782m-4click-ici21-vs-dur,word,experiments/s782m-4click-ici21-vs-dur/score.py,,word,s782m-4click-ici21-vs-dur.json::verdict,,,,,,,"NOT_SUPPORTED; fixed or second failed conditions: 1 fixed, 5 p over limit",theories/failed/s782m-4click-ici21-vs-dur.md
+s782m-4click-ici21-vs-dur,number,experiments/s782m-4click-ici21-vs-dur/score.py,,p G4,s782m-4click-ici21-vs-dur.json::specs.G4.p_val,<,0.01,p,10000,,no,,theories/failed/s782m-4click-ici21-vs-dur.md
+s782m-4click-ici21-vs-dur,number,experiments/s782m-4click-ici21-vs-dur/score.py,,p G3,s782m-4click-ici21-vs-dur.json::specs.G3.p_val,<,0.01,p,10000,,no,,theories/failed/s782m-4click-ici21-vs-dur.md
+s782m-4click-ici21-vs-dur,number,experiments/s782m-4click-ici21-vs-dur/score.py,,p G1,s782m-4click-ici21-vs-dur.json::specs.G1.p_val,<,0.01,p,10000,,no,,theories/failed/s782m-4click-ici21-vs-dur.md
+s02-7click-edge-vs-interior-ratio,word,experiments/s02-7click-edge-vs-interior-ratio/score.py,,word,s02-7click-edge-vs-interior-ratio.json::verdict,,,,,,,NOT_SUPPORTED,theories/failed/s02-7click-edge-vs-interior-ratio.md
+s02-7click-edge-vs-interior-ratio,number,experiments/s02-7click-edge-vs-interior-ratio/score.py,,p G1,s02-7click-edge-vs-interior-ratio.json::specs.G1.p_val,<,0.01,p,10000,,yes,,theories/failed/s02-7click-edge-vs-interior-ratio.md
+s02-7click-edge-vs-interior-ratio,number,experiments/s02-7click-edge-vs-interior-ratio/score.py,,p G2,s02-7click-edge-vs-interior-ratio.json::specs.G2.p_val,<,0.01,p,10000,,no,,theories/failed/s02-7click-edge-vs-interior-ratio.md
+s02-7click-edge-vs-interior-ratio,number,experiments/s02-7click-edge-vs-interior-ratio/score.py,,p G3,s02-7click-edge-vs-interior-ratio.json::specs.G3.p_val,<,0.01,p,10000,,no,,theories/failed/s02-7click-edge-vs-interior-ratio.md
+s782m-ici-iqr-vs-nclicks,word,experiments/s782m-ici-iqr-vs-nclicks/score.py,,word,t4471.json::verdict,,,,,,,"NOT_SUPPORTED; fixed or second failed conditions: 0 fixed, 2 p over limit",theories/failed/s782m-ici-iqr-vs-nclicks.md
+s782m-ici-iqr-vs-nclicks,number,experiments/s782m-ici-iqr-vs-nclicks/score.py,,p G2,t4471.json::results.G2.p_val,<,0.01,p,10000,,no,,theories/failed/s782m-ici-iqr-vs-nclicks.md
+s782m-ici-iqr-vs-nclicks,number,experiments/s782m-ici-iqr-vs-nclicks/score.py,,p P1,t4471.json::results.P1.p_val,<,0.01,p,10000,,no,,theories/failed/s782m-ici-iqr-vs-nclicks.md
+s782m-ici-iqr-vs-nclicks,number,experiments/s782m-ici-iqr-vs-nclicks/score.py,,p G1,t4471.json::results.G1.p_val,<,0.01,p,10000,,no,,theories/failed/s782m-ici-iqr-vs-nclicks.md
+cross-ocean-coda-duration-cv,word,score.py,,word,t2931.json::verdict,,,,,,,,theories/current/cross-ocean-coda-duration-cv.md
+cross-ocean-coda-duration-cv,number,score.py,,"p against slope -0.5, S02",t2931.json::primary.S02.p_half,<=,0.0125,p,10000,,yes,,theories/current/cross-ocean-coda-duration-cv.md
+clean-beginning-depth,decides nothing,,,,,,,,,,,"inconclusive by a fixed floor (33 and 18 excess cases, 20 needed); the moved shift p is not in the rule",theories/current/clean-beginning-depth.md
+s19a-turn-partner-last-ici-vs-response-latency,word,experiments/s19a-turn-partner-last-ici-vs-response-latency/score.py,,word,t4134.json::verdict,,,,,,,"NOT_SUPPORTED; fixed or second failed conditions: 0 fixed, 4 p over limit",theories/failed/s19a-turn-partner-last-ici-vs-response-latency.md
+s19a-turn-partner-last-ici-vs-response-latency,number,experiments/s19a-turn-partner-last-ici-vs-response-latency/score.py,,p G3,t4134.json::results.G3.p_val,<,0.01,p,10000,,no,,theories/failed/s19a-turn-partner-last-ici-vs-response-latency.md
+s19a-turn-partner-last-ici-vs-response-latency,number,experiments/s19a-turn-partner-last-ici-vs-response-latency/score.py,,p P1,t4134.json::results.P1.p_val,<,0.01,p,10000,,no,,theories/failed/s19a-turn-partner-last-ici-vs-response-latency.md
+s19a-turn-partner-last-ici-vs-response-latency,number,experiments/s19a-turn-partner-last-ici-vs-response-latency/score.py,,p G2,t4134.json::results.G2.p_val,<,0.01,p,10000,,no,,theories/failed/s19a-turn-partner-last-ici-vs-response-latency.md
+s01-5r1-ici41-vs-dur,word,experiments/s01-5r1-ici41-vs-dur/score.py,,word,s01-5r1-ici41-vs-dur.json::verdict,,,,,,,"NOT_SUPPORTED; fixed or second failed conditions: 0 fixed, 3 p over limit",theories/failed/s01-5r1-ici41-vs-dur.md
+s01-5r1-ici41-vs-dur,number,experiments/s01-5r1-ici41-vs-dur/score.py,,p P1,s01-5r1-ici41-vs-dur.json::specs.P1.p_val,<,0.01,p,10000,,no,,theories/failed/s01-5r1-ici41-vs-dur.md
+s01-5r1-ici41-vs-dur,number,experiments/s01-5r1-ici41-vs-dur/score.py,,p G2,s01-5r1-ici41-vs-dur.json::specs.G2.p_val,<,0.01,p,10000,,no,,theories/failed/s01-5r1-ici41-vs-dur.md
+s01-5r1-ici41-vs-dur,number,experiments/s01-5r1-ici41-vs-dur/score.py,,p G1,s01-5r1-ici41-vs-dur.json::specs.G1.p_val,<,0.01,p,10000,,no,,theories/failed/s01-5r1-ici41-vs-dur.md
+same-call-again,decides nothing,,,,,,,,,,,the main p is .396 against .05; the moved lines are later checks and a power trial,theories/failed/same-call-again.md
+echo-dependence,word,simulate.py,,word,all,,,,,,,the planned positive excess held in both halves,theories/current/echo-dependence.md
+echo-dependence,number,simulate.py,,"mean excess, first half",re:mean excess (-?[\d.]+),>,0,other,64,,yes,,theories/current/echo-dependence.md
+echo-dependence,number,simulate.py,,"mean excess, repeat half",re:mean excess .*?mean excess (-?[\d.]+),>,0,other,64,,yes,,theories/current/echo-dependence.md
+dive-trend,verdict not run,,,,,,,,,,,the programs that give the verdict lack S06 and Gulf of California files; only a calibration ran,theories/current/dive-trend.md
+s02-6click-ici32-vs-dur,word,experiments/s02-6click-ici32-vs-dur/score.py,,word,s02-6click-ici32-vs-dur.json::verdict,,,,,,,"NOT_SUPPORTED; fixed or second failed conditions: 2 fixed, 5 p over limit",theories/failed/s02-6click-ici32-vs-dur.md
+s02-6click-ici32-vs-dur,number,experiments/s02-6click-ici32-vs-dur/score.py,,p G1,s02-6click-ici32-vs-dur.json::specs.G1.p_val,<,0.01,p,10000,,no,,theories/failed/s02-6click-ici32-vs-dur.md
+s02-6click-ici32-vs-dur,number,experiments/s02-6click-ici32-vs-dur/score.py,,p G3,s02-6click-ici32-vs-dur.json::specs.G3.p_val,<,0.01,p,10000,,no,,theories/failed/s02-6click-ici32-vs-dur.md
+s02-6click-ici32-vs-dur,number,experiments/s02-6click-ici32-vs-dur/score.py,,p P1,s02-6click-ici32-vs-dur.json::specs.P1.p_val,<,0.01,p,10000,,no,,theories/failed/s02-6click-ici32-vs-dur.md
+s02-5click-cv-vs-duration,word,experiments/s02-5click-cv-vs-duration/score.py,,word,s02-5click-cv-vs-duration.json::verdict,,,,,,,"NOT_SUPPORTED; fixed or second failed conditions: 0 fixed, 2 p over limit",theories/failed/s02-5click-cv-vs-duration.md
+s02-5click-cv-vs-duration,number,experiments/s02-5click-cv-vs-duration/score.py,,p G1,s02-5click-cv-vs-duration.json::specs.G1.p_val,<,0.01,p,10000,,no,,theories/failed/s02-5click-cv-vs-duration.md
+s02-5click-cv-vs-duration,number,experiments/s02-5click-cv-vs-duration/score.py,,p P1,s02-5click-cv-vs-duration.json::specs.P1.p_val,<,0.01,p,10000,,no,,theories/failed/s02-5click-cv-vs-duration.md
+s02-5click-cv-vs-duration,number,experiments/s02-5click-cv-vs-duration/score.py,,p G3,s02-5click-cv-vs-duration.json::specs.G3.p_val,<,0.01,p,10000,,no,,theories/failed/s02-5click-cv-vs-duration.md
+s01-5click-cv-vs-duration,word,experiments/s01-5click-cv-vs-duration/score.py,,word,s01-5click-cv-vs-duration.json::verdict,,,,,,,NOT_SUPPORTED,theories/failed/s01-5click-cv-vs-duration.md
+s01-5click-cv-vs-duration,number,experiments/s01-5click-cv-vs-duration/score.py,,p G2,s01-5click-cv-vs-duration.json::specs.G2.p_val,<,0.01,p,10000,,yes,,theories/failed/s01-5click-cv-vs-duration.md
+s01-5click-cv-vs-duration,number,experiments/s01-5click-cv-vs-duration/score.py,,p G4,s01-5click-cv-vs-duration.json::specs.G4.p_val,<,0.01,p,10000,,no,,theories/failed/s01-5click-cv-vs-duration.md
+s01-5click-cv-vs-duration,number,experiments/s01-5click-cv-vs-duration/score.py,,p P1,s01-5click-cv-vs-duration.json::specs.P1.p_val,<,0.01,p,10000,,no,,theories/failed/s01-5click-cv-vs-duration.md
+cross-ocean-coda-linear-vs-curved-contour,decides nothing,,,,,,,,,,,"the p that fails the rule (S19A .0244, limit .01) is the same in every set; no moved number is compared with its limit",theories/current/cross-ocean-coda-linear-vs-curved-contour.md
+s01-5r1-edge-vs-interior-ratio,word,experiments/s01-5r1-edge-vs-interior-ratio/score.py,,word,t4182.json::verdict,,,,,,,"NOT_SUPPORTED; fixed or second failed conditions: 0 fixed, 5 p over limit",theories/failed/s01-5r1-edge-vs-interior-ratio.md
+s01-5r1-edge-vs-interior-ratio,number,experiments/s01-5r1-edge-vs-interior-ratio/score.py,,p G3,t4182.json::results.G3.p_val,<,0.01,p,10000,,no,,theories/failed/s01-5r1-edge-vs-interior-ratio.md
+s01-5r1-edge-vs-interior-ratio,number,experiments/s01-5r1-edge-vs-interior-ratio/score.py,,p P1,t4182.json::results.P1.p_val,<,0.01,p,10000,,no,,theories/failed/s01-5r1-edge-vs-interior-ratio.md
+s01-5r1-edge-vs-interior-ratio,number,experiments/s01-5r1-edge-vs-interior-ratio/score.py,,p G4,t4182.json::results.G4.p_val,<,0.01,p,10000,,no,,theories/failed/s01-5r1-edge-vs-interior-ratio.md
+s02-8click-cv-vs-duration,word,experiments/s02-8click-cv-vs-duration/score.py,,word,s02-8click-cv-vs-duration.json::verdict,,,,,,,"NOT_SUPPORTED; fixed or second failed conditions: 0 fixed, 3 p over limit",theories/failed/s02-8click-cv-vs-duration.md
+s02-8click-cv-vs-duration,number,experiments/s02-8click-cv-vs-duration/score.py,,p P1,s02-8click-cv-vs-duration.json::specs.P1.p_val,<,0.01,p,10000,,no,,theories/failed/s02-8click-cv-vs-duration.md
+s02-8click-cv-vs-duration,number,experiments/s02-8click-cv-vs-duration/score.py,,p G3,s02-8click-cv-vs-duration.json::specs.G3.p_val,<,0.01,p,10000,,no,,theories/failed/s02-8click-cv-vs-duration.md
+s02-8click-cv-vs-duration,number,experiments/s02-8click-cv-vs-duration/score.py,,p G1,s02-8click-cv-vs-duration.json::specs.G1.p_val,<,0.01,p,10000,,no,,theories/failed/s02-8click-cv-vs-duration.md
+shared-track,word,audit.py,,word,all,,,,,,,the rule asks for at least 10 further exclusions and for the 221 and 23 of the earlier study again,theories/current/shared-track.md
+shared-track,number,audit.py,,"further cases excluded, of the witnesses",re:primary +0\.00 +\d+ +\d+ +(\d+),>=,10,count,244,,yes,,theories/current/shared-track.md
+rhythm-read,decides nothing,,,,,,,,,,,the moved rows are in the second program; the program of the locked decision prints no crossing,theories/current/rhythm-read.md
+s02-6click-ici3-vs-ici2-ratio,word,experiments/s02-6click-ici3-vs-ici2-ratio/score.py,,word,s02-6click-ici3-vs-ici2-ratio.json::verdict,,,,,,,"NOT_SUPPORTED; fixed or second failed conditions: 0 fixed, 2 p over limit",theories/failed/s02-6click-ici3-vs-ici2-ratio.md
+s02-6click-ici3-vs-ici2-ratio,number,experiments/s02-6click-ici3-vs-ici2-ratio/score.py,,p G2,s02-6click-ici3-vs-ici2-ratio.json::specs.G2.p_val,<,0.01,p,10000,,no,,theories/failed/s02-6click-ici3-vs-ici2-ratio.md
+s02-6click-ici3-vs-ici2-ratio,number,experiments/s02-6click-ici3-vs-ici2-ratio/score.py,,p G1,s02-6click-ici3-vs-ici2-ratio.json::specs.G1.p_val,<,0.01,p,10000,,no,,theories/failed/s02-6click-ici3-vs-ici2-ratio.md
+s02-6click-ici3-vs-ici2-ratio,number,experiments/s02-6click-ici3-vs-ici2-ratio/score.py,,p P1,s02-6click-ici3-vs-ici2-ratio.json::specs.P1.p_val,<,0.01,p,10000,,no,,theories/failed/s02-6click-ici3-vs-ici2-ratio.md
+s01-113-cv-vs-duration,word,experiments/s01-113-cv-vs-duration/score.py,,word,s01-113-cv-vs-duration.json::verdict,,,,,,,NOT_SUPPORTED,theories/failed/s01-113-cv-vs-duration.md
+s01-113-cv-vs-duration,number,experiments/s01-113-cv-vs-duration/score.py,,p G2,s01-113-cv-vs-duration.json::specs.G2.p_val,<,0.01,p,10000,,yes,,theories/failed/s01-113-cv-vs-duration.md
+s01-113-cv-vs-duration,number,experiments/s01-113-cv-vs-duration/score.py,,p G4,s01-113-cv-vs-duration.json::specs.G4.p_val,<,0.01,p,10000,,no,,theories/failed/s01-113-cv-vs-duration.md
+s01-113-cv-vs-duration,number,experiments/s01-113-cv-vs-duration/score.py,,p P1,s01-113-cv-vs-duration.json::specs.P1.p_val,<,0.01,p,10000,,no,,theories/failed/s01-113-cv-vs-duration.md
