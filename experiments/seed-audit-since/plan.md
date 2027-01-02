@@ -72,3 +72,7 @@ The strongest rival to a reassuring share: many words may be settled by a number
 ## What it cannot show
 
 A word that survives new seeds is not thereby right. Nothing here checks data, plans, clocks or code. Draws made by other means than `random` and `numpy.random` are not changed. Slow studies are not covered, and they may differ from fast ones. This says nothing new about whales.
+
+## Note of 2 January 2027, before stage 1: other names of the inputs
+
+After the study list was counted and three studies were run once to test the runner, and before stage 1. Commands name the same table in different ways. `INPUTS` therefore holds the tables under their own names and also as: `S19A.csv`, `RETAG.csv`, `retag.csv`, `retagged.csv` (S19A); `S02.csv`, `PacificCodas.csv` (S02); `DIALOGUES.csv`, `dialogues.csv` (the dialogues table); `med.csv`, `mediterranean_codas.csv`, `S782M.csv` (S782M). The name `S01.csv` is not given, because it is used for either S01 table. The three test runs (`target-clock-bouts`, `s02-5click-ici32-vs-dur`, `short-long-motifs`) are thrown away and repeated in stage 1.
