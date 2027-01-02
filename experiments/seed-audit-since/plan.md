@@ -92,3 +92,14 @@ Stage 1 had been seen for these studies, so the first two points are rules settl
 * **No printed word.** Where a program prints no verdict word, the word is whether every listed number of the rule is met (`where` is `all` in `reading.csv`).
 * **How the batch studies were read.** Many studies share one rule: supported if five cells have enough units, one sign and `p < .01`. For these a small script outside the repository took the cells from the `K = 0` result file and listed up to three p values, first those that can turn the word, then those nearest .01. Their rule and their page were checked by a search.
 * **Earlier notes.** The theory pages of the read studies were searched for a withdrawal, a qualification or a check with other seeds.
+
+## Note of 3 January 2027, after stage 2: a fault in the author rule, and the fix
+
+The command of step 2 shows no adding commit for 1,029 new programs, because they arrived in a merge commit. `run.py` counted them as not ours. With merge commits included (`git log --reverse --no-renames --diff-merges=c`, the first commit that shows the path) every file has an author, our files are the same 148 as before, and none of them is in a study that was run. So the study list stands. The authors for the interval are taken by the corrected command.
+
+## Note of 3 January 2027, before stage 3
+
+Two studies print another word in some set.
+
+* `echo-dependence` draws 64 seeds per half. Stage 3 draws 9,999 per half. With the published starts the two halves would then share seeds, so the repeat half starts at 111999 (after the first). The leave-one-out range, which is printed but not in the rule, is left out: it grows with the square of the seeds. Same fence, one process per half.
+* `s01-113-cv-vs-duration` already draws 10,000, so there is nothing to raise.

@@ -20,15 +20,111 @@ short-long-motifs,2,number,gain over shuffled copies (bits),-0.00224902527840959
 s01-5r1-cv-vs-duration,0,word,word,NOT_SUPPORTED
 s01-5r1-cv-vs-duration,1,word,word,NOT_SUPPORTED
 s01-5r1-cv-vs-duration,2,word,word,NOT_SUPPORTED
+s01-5r1-cv-vs-duration,3,word,word,NOT_SUPPORTED
+s01-5r1-cv-vs-duration,4,word,word,NOT_SUPPORTED
+s01-5r1-cv-vs-duration,5,word,word,NOT_SUPPORTED
+s01-5r1-cv-vs-duration,6,word,word,NOT_SUPPORTED
+s01-5r1-cv-vs-duration,7,word,word,NOT_SUPPORTED
+s01-5r1-cv-vs-duration,8,word,word,NOT_SUPPORTED
+s01-5r1-cv-vs-duration,9,word,word,NOT_SUPPORTED
+s01-5r1-cv-vs-duration,10,word,word,NOT_SUPPORTED
+s01-5r1-cv-vs-duration,11,word,word,NOT_SUPPORTED
+s01-5r1-cv-vs-duration,12,word,word,NOT_SUPPORTED
+s01-5r1-cv-vs-duration,13,word,word,NOT_SUPPORTED
+s01-5r1-cv-vs-duration,14,word,word,NOT_SUPPORTED
+s01-5r1-cv-vs-duration,15,word,word,NOT_SUPPORTED
+s01-5r1-cv-vs-duration,16,word,word,NOT_SUPPORTED
+s01-5r1-cv-vs-duration,17,word,word,NOT_SUPPORTED
+s01-5r1-cv-vs-duration,18,word,word,NOT_SUPPORTED
+s01-5r1-cv-vs-duration,19,word,word,NOT_SUPPORTED
+s01-5r1-cv-vs-duration,20,word,word,NOT_SUPPORTED
+s01-5r1-cv-vs-duration,21,word,word,NOT_SUPPORTED
+s01-5r1-cv-vs-duration,22,word,word,NOT_SUPPORTED
+s01-5r1-cv-vs-duration,23,word,word,NOT_SUPPORTED
+s01-5r1-cv-vs-duration,24,word,word,NOT_SUPPORTED
+s01-5r1-cv-vs-duration,25,word,word,NOT_SUPPORTED
+s01-5r1-cv-vs-duration,26,word,word,NOT_SUPPORTED
 s01-5r1-cv-vs-duration,0,number,p G4,0.0082991700829917
 s01-5r1-cv-vs-duration,1,number,p G4,0.009299070092990702
 s01-5r1-cv-vs-duration,2,number,p G4,0.010298970102989701
+s01-5r1-cv-vs-duration,3,number,p G4,0.007699230076992301
+s01-5r1-cv-vs-duration,4,number,p G4,0.008399160083991601
+s01-5r1-cv-vs-duration,5,number,p G4,0.0081991800819918
+s01-5r1-cv-vs-duration,6,number,p G4,0.0071992800719928
+s01-5r1-cv-vs-duration,7,number,p G4,0.007799220077992201
+s01-5r1-cv-vs-duration,8,number,p G4,0.009799020097990201
+s01-5r1-cv-vs-duration,9,number,p G4,0.008599140085991401
+s01-5r1-cv-vs-duration,10,number,p G4,0.006899310068993101
+s01-5r1-cv-vs-duration,11,number,p G4,0.0091990800919908
+s01-5r1-cv-vs-duration,12,number,p G4,0.008399160083991601
+s01-5r1-cv-vs-duration,13,number,p G4,0.0072992700729927005
+s01-5r1-cv-vs-duration,14,number,p G4,0.007499250074992501
+s01-5r1-cv-vs-duration,15,number,p G4,0.007999200079992
+s01-5r1-cv-vs-duration,16,number,p G4,0.007699230076992301
+s01-5r1-cv-vs-duration,17,number,p G4,0.008399160083991601
+s01-5r1-cv-vs-duration,18,number,p G4,0.0082991700829917
+s01-5r1-cv-vs-duration,19,number,p G4,0.0081991800819918
+s01-5r1-cv-vs-duration,20,number,p G4,0.010298970102989701
+s01-5r1-cv-vs-duration,21,number,p G4,0.006099390060993901
+s01-5r1-cv-vs-duration,22,number,p G4,0.006999300069993001
+s01-5r1-cv-vs-duration,23,number,p G4,0.007499250074992501
+s01-5r1-cv-vs-duration,24,number,p G4,0.009499050094990502
+s01-5r1-cv-vs-duration,25,number,p G4,0.007099290070992901
+s01-5r1-cv-vs-duration,26,number,p G4,0.0071992800719928
 s01-5r1-cv-vs-duration,0,number,p G1,9.999000099990002e-05
 s01-5r1-cv-vs-duration,1,number,p G1,0.00029997000299970003
 s01-5r1-cv-vs-duration,2,number,p G1,0.00039996000399960006
+s01-5r1-cv-vs-duration,3,number,p G1,0.00029997000299970003
+s01-5r1-cv-vs-duration,4,number,p G1,0.00019998000199980003
+s01-5r1-cv-vs-duration,5,number,p G1,0.00039996000399960006
+s01-5r1-cv-vs-duration,6,number,p G1,0.0005999400059994001
+s01-5r1-cv-vs-duration,7,number,p G1,0.00019998000199980003
+s01-5r1-cv-vs-duration,8,number,p G1,0.0010998900109989002
+s01-5r1-cv-vs-duration,9,number,p G1,0.00029997000299970003
+s01-5r1-cv-vs-duration,10,number,p G1,0.00039996000399960006
+s01-5r1-cv-vs-duration,11,number,p G1,0.00019998000199980003
+s01-5r1-cv-vs-duration,12,number,p G1,0.0007999200079992001
+s01-5r1-cv-vs-duration,13,number,p G1,0.0004999500049995
+s01-5r1-cv-vs-duration,14,number,p G1,0.00029997000299970003
+s01-5r1-cv-vs-duration,15,number,p G1,0.00029997000299970003
+s01-5r1-cv-vs-duration,16,number,p G1,0.00039996000399960006
+s01-5r1-cv-vs-duration,17,number,p G1,0.0005999400059994001
+s01-5r1-cv-vs-duration,18,number,p G1,0.00039996000399960006
+s01-5r1-cv-vs-duration,19,number,p G1,0.0005999400059994001
+s01-5r1-cv-vs-duration,20,number,p G1,0.00029997000299970003
+s01-5r1-cv-vs-duration,21,number,p G1,0.00039996000399960006
+s01-5r1-cv-vs-duration,22,number,p G1,0.00029997000299970003
+s01-5r1-cv-vs-duration,23,number,p G1,0.0004999500049995
+s01-5r1-cv-vs-duration,24,number,p G1,0.00039996000399960006
+s01-5r1-cv-vs-duration,25,number,p G1,0.0007999200079992001
+s01-5r1-cv-vs-duration,26,number,p G1,0.0004999500049995
 s01-5r1-cv-vs-duration,0,number,p G2,0.051094890510948905
 s01-5r1-cv-vs-duration,1,number,p G2,0.0504949505049495
 s01-5r1-cv-vs-duration,2,number,p G2,0.05169483051694831
+s01-5r1-cv-vs-duration,3,number,p G2,0.047995200479952004
+s01-5r1-cv-vs-duration,4,number,p G2,0.051094890510948905
+s01-5r1-cv-vs-duration,5,number,p G2,0.0522947705229477
+s01-5r1-cv-vs-duration,6,number,p G2,0.051294870512948704
+s01-5r1-cv-vs-duration,7,number,p G2,0.051094890510948905
+s01-5r1-cv-vs-duration,8,number,p G2,0.054394560543945605
+s01-5r1-cv-vs-duration,9,number,p G2,0.052094790520947905
+s01-5r1-cv-vs-duration,10,number,p G2,0.0504949505049495
+s01-5r1-cv-vs-duration,11,number,p G2,0.048795120487951205
+s01-5r1-cv-vs-duration,12,number,p G2,0.05299470052994701
+s01-5r1-cv-vs-duration,13,number,p G2,0.053594640535946404
+s01-5r1-cv-vs-duration,14,number,p G2,0.0486951304869513
+s01-5r1-cv-vs-duration,15,number,p G2,0.051394860513948606
+s01-5r1-cv-vs-duration,16,number,p G2,0.04889511048895111
+s01-5r1-cv-vs-duration,17,number,p G2,0.0496950304969503
+s01-5r1-cv-vs-duration,18,number,p G2,0.04989501049895011
+s01-5r1-cv-vs-duration,19,number,p G2,0.053394660533946606
+s01-5r1-cv-vs-duration,20,number,p G2,0.0471952804719528
+s01-5r1-cv-vs-duration,21,number,p G2,0.052594740525947405
+s01-5r1-cv-vs-duration,22,number,p G2,0.05089491050894911
+s01-5r1-cv-vs-duration,23,number,p G2,0.047595240475952406
+s01-5r1-cv-vs-duration,24,number,p G2,0.051994800519948
+s01-5r1-cv-vs-duration,25,number,p G2,0.05369463053694631
+s01-5r1-cv-vs-duration,26,number,p G2,0.0547945205479452
 s09-iff-rival-size,0,word,word,FAILED (well-powered null)
 s09-iff-rival-size,1,word,word,FAILED (well-powered null)
 s09-iff-rival-size,2,word,word,FAILED (well-powered null)
@@ -104,15 +200,111 @@ s01-4click-ici21-vs-dur,2,number,p G2,0.12098790120987901
 s02-final-step-ratio-vs-duration,0,word,word,NOT_SUPPORTED
 s02-final-step-ratio-vs-duration,1,word,word,NOT_SUPPORTED
 s02-final-step-ratio-vs-duration,2,word,word,NOT_SUPPORTED
+s02-final-step-ratio-vs-duration,3,word,word,NOT_SUPPORTED
+s02-final-step-ratio-vs-duration,4,word,word,NOT_SUPPORTED
+s02-final-step-ratio-vs-duration,5,word,word,NOT_SUPPORTED
+s02-final-step-ratio-vs-duration,6,word,word,NOT_SUPPORTED
+s02-final-step-ratio-vs-duration,7,word,word,NOT_SUPPORTED
+s02-final-step-ratio-vs-duration,8,word,word,NOT_SUPPORTED
+s02-final-step-ratio-vs-duration,9,word,word,NOT_SUPPORTED
+s02-final-step-ratio-vs-duration,10,word,word,NOT_SUPPORTED
+s02-final-step-ratio-vs-duration,11,word,word,NOT_SUPPORTED
+s02-final-step-ratio-vs-duration,12,word,word,NOT_SUPPORTED
+s02-final-step-ratio-vs-duration,13,word,word,NOT_SUPPORTED
+s02-final-step-ratio-vs-duration,14,word,word,NOT_SUPPORTED
+s02-final-step-ratio-vs-duration,15,word,word,NOT_SUPPORTED
+s02-final-step-ratio-vs-duration,16,word,word,NOT_SUPPORTED
+s02-final-step-ratio-vs-duration,17,word,word,NOT_SUPPORTED
+s02-final-step-ratio-vs-duration,18,word,word,NOT_SUPPORTED
+s02-final-step-ratio-vs-duration,19,word,word,NOT_SUPPORTED
+s02-final-step-ratio-vs-duration,20,word,word,NOT_SUPPORTED
+s02-final-step-ratio-vs-duration,21,word,word,NOT_SUPPORTED
+s02-final-step-ratio-vs-duration,22,word,word,NOT_SUPPORTED
+s02-final-step-ratio-vs-duration,23,word,word,NOT_SUPPORTED
+s02-final-step-ratio-vs-duration,24,word,word,NOT_SUPPORTED
+s02-final-step-ratio-vs-duration,25,word,word,NOT_SUPPORTED
+s02-final-step-ratio-vs-duration,26,word,word,NOT_SUPPORTED
 s02-final-step-ratio-vs-duration,0,number,p G2,0.0112988701129887
 s02-final-step-ratio-vs-duration,1,number,p G2,0.009999000099990002
 s02-final-step-ratio-vs-duration,2,number,p G2,0.011498850114988501
+s02-final-step-ratio-vs-duration,3,number,p G2,0.010298970102989701
+s02-final-step-ratio-vs-duration,4,number,p G2,0.0112988701129887
+s02-final-step-ratio-vs-duration,5,number,p G2,0.010498950104989501
+s02-final-step-ratio-vs-duration,6,number,p G2,0.0122987701229877
+s02-final-step-ratio-vs-duration,7,number,p G2,0.0098990100989901
+s02-final-step-ratio-vs-duration,8,number,p G2,0.0108989101089891
+s02-final-step-ratio-vs-duration,9,number,p G2,0.0100989901009899
+s02-final-step-ratio-vs-duration,10,number,p G2,0.0100989901009899
+s02-final-step-ratio-vs-duration,11,number,p G2,0.0108989101089891
+s02-final-step-ratio-vs-duration,12,number,p G2,0.010698930106989302
+s02-final-step-ratio-vs-duration,13,number,p G2,0.0122987701229877
+s02-final-step-ratio-vs-duration,14,number,p G2,0.012898710128987101
+s02-final-step-ratio-vs-duration,15,number,p G2,0.0103989601039896
+s02-final-step-ratio-vs-duration,16,number,p G2,0.009299070092990702
+s02-final-step-ratio-vs-duration,17,number,p G2,0.013098690130986902
+s02-final-step-ratio-vs-duration,18,number,p G2,0.009799020097990201
+s02-final-step-ratio-vs-duration,19,number,p G2,0.010998900109989001
+s02-final-step-ratio-vs-duration,20,number,p G2,0.0108989101089891
+s02-final-step-ratio-vs-duration,21,number,p G2,0.0110988901109889
+s02-final-step-ratio-vs-duration,22,number,p G2,0.0112988701129887
+s02-final-step-ratio-vs-duration,23,number,p G2,0.0108989101089891
+s02-final-step-ratio-vs-duration,24,number,p G2,0.009599040095990401
+s02-final-step-ratio-vs-duration,25,number,p G2,0.009499050094990502
+s02-final-step-ratio-vs-duration,26,number,p G2,0.0108989101089891
 s02-final-step-ratio-vs-duration,0,number,p P1,0.000999900009999
 s02-final-step-ratio-vs-duration,1,number,p P1,0.0007999200079992001
 s02-final-step-ratio-vs-duration,2,number,p P1,0.0013998600139986002
+s02-final-step-ratio-vs-duration,3,number,p P1,0.0010998900109989002
+s02-final-step-ratio-vs-duration,4,number,p P1,0.0008999100089991
+s02-final-step-ratio-vs-duration,5,number,p P1,0.0005999400059994001
+s02-final-step-ratio-vs-duration,6,number,p P1,0.0005999400059994001
+s02-final-step-ratio-vs-duration,7,number,p P1,0.0010998900109989002
+s02-final-step-ratio-vs-duration,8,number,p P1,0.0010998900109989002
+s02-final-step-ratio-vs-duration,9,number,p P1,0.0007999200079992001
+s02-final-step-ratio-vs-duration,10,number,p P1,0.0005999400059994001
+s02-final-step-ratio-vs-duration,11,number,p P1,0.0005999400059994001
+s02-final-step-ratio-vs-duration,12,number,p P1,0.0010998900109989002
+s02-final-step-ratio-vs-duration,13,number,p P1,0.000999900009999
+s02-final-step-ratio-vs-duration,14,number,p P1,0.0014998500149985001
+s02-final-step-ratio-vs-duration,15,number,p P1,0.00039996000399960006
+s02-final-step-ratio-vs-duration,16,number,p P1,0.0007999200079992001
+s02-final-step-ratio-vs-duration,17,number,p P1,0.000999900009999
+s02-final-step-ratio-vs-duration,18,number,p P1,0.0011998800119988001
+s02-final-step-ratio-vs-duration,19,number,p P1,0.0006999300069993001
+s02-final-step-ratio-vs-duration,20,number,p P1,0.0004999500049995
+s02-final-step-ratio-vs-duration,21,number,p P1,0.0008999100089991
+s02-final-step-ratio-vs-duration,22,number,p P1,0.0005999400059994001
+s02-final-step-ratio-vs-duration,23,number,p P1,0.0012998700129987
+s02-final-step-ratio-vs-duration,24,number,p P1,0.000999900009999
+s02-final-step-ratio-vs-duration,25,number,p P1,0.0011998800119988001
+s02-final-step-ratio-vs-duration,26,number,p P1,0.0010998900109989002
 s02-final-step-ratio-vs-duration,0,number,p G1,0.00029997000299970003
 s02-final-step-ratio-vs-duration,1,number,p G1,0.0005999400059994001
 s02-final-step-ratio-vs-duration,2,number,p G1,0.00039996000399960006
+s02-final-step-ratio-vs-duration,3,number,p G1,0.00019998000199980003
+s02-final-step-ratio-vs-duration,4,number,p G1,0.00019998000199980003
+s02-final-step-ratio-vs-duration,5,number,p G1,0.00039996000399960006
+s02-final-step-ratio-vs-duration,6,number,p G1,0.00029997000299970003
+s02-final-step-ratio-vs-duration,7,number,p G1,0.0004999500049995
+s02-final-step-ratio-vs-duration,8,number,p G1,0.00019998000199980003
+s02-final-step-ratio-vs-duration,9,number,p G1,0.00039996000399960006
+s02-final-step-ratio-vs-duration,10,number,p G1,0.00029997000299970003
+s02-final-step-ratio-vs-duration,11,number,p G1,0.0004999500049995
+s02-final-step-ratio-vs-duration,12,number,p G1,0.0007999200079992001
+s02-final-step-ratio-vs-duration,13,number,p G1,0.00039996000399960006
+s02-final-step-ratio-vs-duration,14,number,p G1,0.0004999500049995
+s02-final-step-ratio-vs-duration,15,number,p G1,0.0007999200079992001
+s02-final-step-ratio-vs-duration,16,number,p G1,9.999000099990002e-05
+s02-final-step-ratio-vs-duration,17,number,p G1,0.00019998000199980003
+s02-final-step-ratio-vs-duration,18,number,p G1,0.00029997000299970003
+s02-final-step-ratio-vs-duration,19,number,p G1,0.0004999500049995
+s02-final-step-ratio-vs-duration,20,number,p G1,0.00029997000299970003
+s02-final-step-ratio-vs-duration,21,number,p G1,0.00019998000199980003
+s02-final-step-ratio-vs-duration,22,number,p G1,0.0004999500049995
+s02-final-step-ratio-vs-duration,23,number,p G1,0.0004999500049995
+s02-final-step-ratio-vs-duration,24,number,p G1,0.00019998000199980003
+s02-final-step-ratio-vs-duration,25,number,p G1,0.00019998000199980003
+s02-final-step-ratio-vs-duration,26,number,p G1,0.00029997000299970003
 s02-4click-ici3-vs-ici2-ratio,0,word,word,NOT_SUPPORTED
 s02-4click-ici3-vs-ici2-ratio,1,word,word,NOT_SUPPORTED
 s02-4click-ici3-vs-ici2-ratio,2,word,word,NOT_SUPPORTED
@@ -236,12 +428,84 @@ s01-5r1-ici41-vs-dur,2,number,p G1,9.999000099990002e-05
 echo-dependence,0,word,word,True
 echo-dependence,1,word,word,False
 echo-dependence,2,word,word,True
+echo-dependence,3,word,word,True
+echo-dependence,4,word,word,True
+echo-dependence,5,word,word,True
+echo-dependence,6,word,word,True
+echo-dependence,7,word,word,True
+echo-dependence,8,word,word,False
+echo-dependence,9,word,word,True
+echo-dependence,10,word,word,True
+echo-dependence,11,word,word,True
+echo-dependence,12,word,word,True
+echo-dependence,13,word,word,True
+echo-dependence,14,word,word,True
+echo-dependence,15,word,word,True
+echo-dependence,16,word,word,True
+echo-dependence,17,word,word,True
+echo-dependence,18,word,word,True
+echo-dependence,19,word,word,True
+echo-dependence,20,word,word,True
+echo-dependence,21,word,word,True
+echo-dependence,22,word,word,False
+echo-dependence,23,word,word,True
+echo-dependence,24,word,word,True
+echo-dependence,25,word,word,True
+echo-dependence,26,word,word,True
 echo-dependence,0,number,"mean excess, first half",0.009766
 echo-dependence,1,number,"mean excess, first half",0.000000
 echo-dependence,2,number,"mean excess, first half",0.005046
+echo-dependence,3,number,"mean excess, first half",0.012004
+echo-dependence,4,number,"mean excess, first half",0.005046
+echo-dependence,5,number,"mean excess, first half",0.006246
+echo-dependence,6,number,"mean excess, first half",0.005046
+echo-dependence,7,number,"mean excess, first half",0.009766
+echo-dependence,8,number,"mean excess, first half",0.005046
+echo-dependence,9,number,"mean excess, first half",0.002563
+echo-dependence,10,number,"mean excess, first half",0.007446
+echo-dependence,11,number,"mean excess, first half",0.007446
+echo-dependence,12,number,"mean excess, first half",0.002563
+echo-dependence,13,number,"mean excess, first half",0.009766
+echo-dependence,14,number,"mean excess, first half",0.006246
+echo-dependence,15,number,"mean excess, first half",0.002563
+echo-dependence,16,number,"mean excess, first half",0.009766
+echo-dependence,17,number,"mean excess, first half",0.009766
+echo-dependence,18,number,"mean excess, first half",0.002563
+echo-dependence,19,number,"mean excess, first half",0.008606
+echo-dependence,20,number,"mean excess, first half",0.007446
+echo-dependence,21,number,"mean excess, first half",0.007446
+echo-dependence,22,number,"mean excess, first half",0.000000
+echo-dependence,23,number,"mean excess, first half",0.002563
+echo-dependence,24,number,"mean excess, first half",0.002563
+echo-dependence,25,number,"mean excess, first half",0.005046
+echo-dependence,26,number,"mean excess, first half",0.007446
 echo-dependence,0,number,"mean excess, repeat half",0.007446
 echo-dependence,1,number,"mean excess, repeat half",0.007446
 echo-dependence,2,number,"mean excess, repeat half",0.002563
+echo-dependence,3,number,"mean excess, repeat half",0.002563
+echo-dependence,4,number,"mean excess, repeat half",0.002563
+echo-dependence,5,number,"mean excess, repeat half",0.009766
+echo-dependence,6,number,"mean excess, repeat half",0.002563
+echo-dependence,7,number,"mean excess, repeat half",0.010885
+echo-dependence,8,number,"mean excess, repeat half",0.000000
+echo-dependence,9,number,"mean excess, repeat half",0.007446
+echo-dependence,10,number,"mean excess, repeat half",0.007446
+echo-dependence,11,number,"mean excess, repeat half",0.005046
+echo-dependence,12,number,"mean excess, repeat half",0.010885
+echo-dependence,13,number,"mean excess, repeat half",0.012004
+echo-dependence,14,number,"mean excess, repeat half",0.007446
+echo-dependence,15,number,"mean excess, repeat half",0.005046
+echo-dependence,16,number,"mean excess, repeat half",0.009766
+echo-dependence,17,number,"mean excess, repeat half",0.002563
+echo-dependence,18,number,"mean excess, repeat half",0.012004
+echo-dependence,19,number,"mean excess, repeat half",0.009766
+echo-dependence,20,number,"mean excess, repeat half",0.005046
+echo-dependence,21,number,"mean excess, repeat half",0.007446
+echo-dependence,22,number,"mean excess, repeat half",0.007446
+echo-dependence,23,number,"mean excess, repeat half",0.007446
+echo-dependence,24,number,"mean excess, repeat half",0.009766
+echo-dependence,25,number,"mean excess, repeat half",0.005046
+echo-dependence,26,number,"mean excess, repeat half",0.002563
 s02-6click-ici32-vs-dur,0,word,word,NOT_SUPPORTED
 s02-6click-ici32-vs-dur,1,word,word,NOT_SUPPORTED
 s02-6click-ici32-vs-dur,2,word,word,NOT_SUPPORTED
@@ -323,12 +587,108 @@ s02-6click-ici3-vs-ici2-ratio,2,number,p P1,9.999000099990002e-05
 s01-113-cv-vs-duration,0,word,word,NOT_SUPPORTED
 s01-113-cv-vs-duration,1,word,word,NOT_SUPPORTED
 s01-113-cv-vs-duration,2,word,word,NOT_SUPPORTED
+s01-113-cv-vs-duration,3,word,word,NOT_SUPPORTED
+s01-113-cv-vs-duration,4,word,word,NOT_SUPPORTED
+s01-113-cv-vs-duration,5,word,word,NOT_SUPPORTED
+s01-113-cv-vs-duration,6,word,word,NOT_SUPPORTED
+s01-113-cv-vs-duration,7,word,word,NOT_SUPPORTED
+s01-113-cv-vs-duration,8,word,word,NOT_SUPPORTED
+s01-113-cv-vs-duration,9,word,word,NOT_SUPPORTED
+s01-113-cv-vs-duration,10,word,word,NOT_SUPPORTED
+s01-113-cv-vs-duration,11,word,word,NOT_SUPPORTED
+s01-113-cv-vs-duration,12,word,word,NOT_SUPPORTED
+s01-113-cv-vs-duration,13,word,word,NOT_SUPPORTED
+s01-113-cv-vs-duration,14,word,word,SUPPORTED
+s01-113-cv-vs-duration,15,word,word,NOT_SUPPORTED
+s01-113-cv-vs-duration,16,word,word,NOT_SUPPORTED
+s01-113-cv-vs-duration,17,word,word,NOT_SUPPORTED
+s01-113-cv-vs-duration,18,word,word,NOT_SUPPORTED
+s01-113-cv-vs-duration,19,word,word,NOT_SUPPORTED
+s01-113-cv-vs-duration,20,word,word,NOT_SUPPORTED
+s01-113-cv-vs-duration,21,word,word,NOT_SUPPORTED
+s01-113-cv-vs-duration,22,word,word,NOT_SUPPORTED
+s01-113-cv-vs-duration,23,word,word,NOT_SUPPORTED
+s01-113-cv-vs-duration,24,word,word,NOT_SUPPORTED
+s01-113-cv-vs-duration,25,word,word,NOT_SUPPORTED
+s01-113-cv-vs-duration,26,word,word,NOT_SUPPORTED
 s01-113-cv-vs-duration,0,number,p G2,0.012598740125987402
 s01-113-cv-vs-duration,1,number,p G2,0.010498950104989501
 s01-113-cv-vs-duration,2,number,p G2,0.012898710128987101
+s01-113-cv-vs-duration,3,number,p G2,0.010298970102989701
+s01-113-cv-vs-duration,4,number,p G2,0.010998900109989001
+s01-113-cv-vs-duration,5,number,p G2,0.012598740125987402
+s01-113-cv-vs-duration,6,number,p G2,0.011498850114988501
+s01-113-cv-vs-duration,7,number,p G2,0.014698530146985302
+s01-113-cv-vs-duration,8,number,p G2,0.0115988401159884
+s01-113-cv-vs-duration,9,number,p G2,0.010698930106989302
+s01-113-cv-vs-duration,10,number,p G2,0.010498950104989501
+s01-113-cv-vs-duration,11,number,p G2,0.013398660133986601
+s01-113-cv-vs-duration,12,number,p G2,0.013598640135986401
+s01-113-cv-vs-duration,13,number,p G2,0.013298670132986702
+s01-113-cv-vs-duration,14,number,p G2,0.009799020097990201
+s01-113-cv-vs-duration,15,number,p G2,0.0117988201179882
+s01-113-cv-vs-duration,16,number,p G2,0.011398860113988602
+s01-113-cv-vs-duration,17,number,p G2,0.0110988901109889
+s01-113-cv-vs-duration,18,number,p G2,0.0108989101089891
+s01-113-cv-vs-duration,19,number,p G2,0.014198580141985802
+s01-113-cv-vs-duration,20,number,p G2,0.0108989101089891
+s01-113-cv-vs-duration,21,number,p G2,0.014098590140985901
+s01-113-cv-vs-duration,22,number,p G2,0.011698830116988301
+s01-113-cv-vs-duration,23,number,p G2,0.012798720127987202
+s01-113-cv-vs-duration,24,number,p G2,0.011998800119988001
+s01-113-cv-vs-duration,25,number,p G2,0.013498650134986502
+s01-113-cv-vs-duration,26,number,p G2,0.012698730126987301
 s01-113-cv-vs-duration,0,number,p G4,0.0059994000599940004
 s01-113-cv-vs-duration,1,number,p G4,0.006099390060993901
 s01-113-cv-vs-duration,2,number,p G4,0.008799120087991202
+s01-113-cv-vs-duration,3,number,p G4,0.0072992700729927005
+s01-113-cv-vs-duration,4,number,p G4,0.008899110088991101
+s01-113-cv-vs-duration,5,number,p G4,0.007799220077992201
+s01-113-cv-vs-duration,6,number,p G4,0.0059994000599940004
+s01-113-cv-vs-duration,7,number,p G4,0.007799220077992201
+s01-113-cv-vs-duration,8,number,p G4,0.008999100089991
+s01-113-cv-vs-duration,9,number,p G4,0.006899310068993101
+s01-113-cv-vs-duration,10,number,p G4,0.006999300069993001
+s01-113-cv-vs-duration,11,number,p G4,0.006999300069993001
+s01-113-cv-vs-duration,12,number,p G4,0.007799220077992201
+s01-113-cv-vs-duration,13,number,p G4,0.007799220077992201
+s01-113-cv-vs-duration,14,number,p G4,0.0086991300869913
+s01-113-cv-vs-duration,15,number,p G4,0.007699230076992301
+s01-113-cv-vs-duration,16,number,p G4,0.0072992700729927005
+s01-113-cv-vs-duration,17,number,p G4,0.008999100089991
+s01-113-cv-vs-duration,18,number,p G4,0.0084991500849915
+s01-113-cv-vs-duration,19,number,p G4,0.007999200079992
+s01-113-cv-vs-duration,20,number,p G4,0.007399260073992601
+s01-113-cv-vs-duration,21,number,p G4,0.006799320067993201
+s01-113-cv-vs-duration,22,number,p G4,0.007999200079992
+s01-113-cv-vs-duration,23,number,p G4,0.0072992700729927005
+s01-113-cv-vs-duration,24,number,p G4,0.007999200079992
+s01-113-cv-vs-duration,25,number,p G4,0.0081991800819918
+s01-113-cv-vs-duration,26,number,p G4,0.0084991500849915
 s01-113-cv-vs-duration,0,number,p P1,9.999000099990002e-05
 s01-113-cv-vs-duration,1,number,p P1,9.999000099990002e-05
 s01-113-cv-vs-duration,2,number,p P1,9.999000099990002e-05
+s01-113-cv-vs-duration,3,number,p P1,9.999000099990002e-05
+s01-113-cv-vs-duration,4,number,p P1,9.999000099990002e-05
+s01-113-cv-vs-duration,5,number,p P1,9.999000099990002e-05
+s01-113-cv-vs-duration,6,number,p P1,9.999000099990002e-05
+s01-113-cv-vs-duration,7,number,p P1,9.999000099990002e-05
+s01-113-cv-vs-duration,8,number,p P1,9.999000099990002e-05
+s01-113-cv-vs-duration,9,number,p P1,9.999000099990002e-05
+s01-113-cv-vs-duration,10,number,p P1,9.999000099990002e-05
+s01-113-cv-vs-duration,11,number,p P1,9.999000099990002e-05
+s01-113-cv-vs-duration,12,number,p P1,9.999000099990002e-05
+s01-113-cv-vs-duration,13,number,p P1,9.999000099990002e-05
+s01-113-cv-vs-duration,14,number,p P1,9.999000099990002e-05
+s01-113-cv-vs-duration,15,number,p P1,9.999000099990002e-05
+s01-113-cv-vs-duration,16,number,p P1,9.999000099990002e-05
+s01-113-cv-vs-duration,17,number,p P1,9.999000099990002e-05
+s01-113-cv-vs-duration,18,number,p P1,9.999000099990002e-05
+s01-113-cv-vs-duration,19,number,p P1,9.999000099990002e-05
+s01-113-cv-vs-duration,20,number,p P1,9.999000099990002e-05
+s01-113-cv-vs-duration,21,number,p P1,9.999000099990002e-05
+s01-113-cv-vs-duration,22,number,p P1,9.999000099990002e-05
+s01-113-cv-vs-duration,23,number,p P1,9.999000099990002e-05
+s01-113-cv-vs-duration,24,number,p P1,9.999000099990002e-05
+s01-113-cv-vs-duration,25,number,p P1,9.999000099990002e-05
+s01-113-cv-vs-duration,26,number,p P1,9.999000099990002e-05

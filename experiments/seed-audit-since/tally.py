@@ -253,7 +253,8 @@ def shares(classes, results):
     new = set(subprocess.run(["git", "ls-tree", "-r", "--name-only", "1a41db49804f55dfccce705b48296a045ff55493", "experiments"], capture_output=True, text=True, check=True).stdout.splitlines())
     who = {}
     name = None
-    for line in subprocess.run(["git", "-c", "core.quotepath=off", "log", "1a41db49804f55dfccce705b48296a045ff55493", "--reverse", "--no-renames", "--diff-filter=A", "--format=@%an", "--name-only", "--", "experiments"], capture_output=True, text=True, check=True).stdout.splitlines():
+    # the oldest commit that shows the path, merge commits included (--diff-merges=c): some files arrive in a merge commit
+    for line in subprocess.run(["git", "-c", "core.quotepath=off", "log", "1a41db49804f55dfccce705b48296a045ff55493", "--reverse", "--no-renames", "--diff-merges=c", "--format=@%an", "--name-only"], capture_output=True, text=True, check=True).stdout.splitlines():
         if line.startswith("@"):
             name = line[1:]
         elif line:
