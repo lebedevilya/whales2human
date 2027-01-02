@@ -76,3 +76,9 @@ A word that survives new seeds is not thereby right. Nothing here checks data, p
 ## Note of 2 January 2027, before stage 1: other names of the inputs
 
 After the study list was counted and three studies were run once to test the runner, and before stage 1. Commands name the same table in different ways. `INPUTS` therefore holds the tables under their own names and also as: `S19A.csv`, `RETAG.csv`, `retag.csv`, `retagged.csv` (S19A); `S02.csv`, `PacificCodas.csv` (S02); `DIALOGUES.csv`, `dialogues.csv` (the dialogues table); `med.csv`, `mediterranean_codas.csv`, `S782M.csv` (S782M). The name `S01.csv` is not given, because it is used for either S01 table. The three test runs (`target-clock-bouts`, `s02-5click-ici32-vs-dur`, `short-long-motifs`) are thrown away and repeated in stage 1.
+
+## Note of 3 January 2027, after stage 1 and before any deciding number was read
+
+* **Reproduction, as coded.** The rule was written in `tally.py` while stage 1 ran. A committed file counts as reached if any one command of the study reaches it. In JSON files the keys that both have are compared, without keys that name a time, date, path, version or checksum.
+* **Missing libraries.** Only numpy and scipy are installed, and nothing may be downloaded. Studies that need pandas, sklearn, soundfile, openpyxl, xlrd or rdata are `error` or `input missing`.
+* **Folder layout.** A command that expects an input under another folder layout or name than `INPUTS` has is `input missing`, also when we hold the table.
