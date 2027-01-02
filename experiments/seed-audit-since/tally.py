@@ -1,7 +1,6 @@
 """Read the runs of run.py and the deciding numbers of reading.csv. The rules are in plan.md.
 
   python3 tally.py stage1 WORK          writes commands.csv and results.csv (one line per study that was run or to run)
-  python3 tally.py show WORK STUDY ...  the moved lines of a study, for reading
   python3 tally.py values WORK          writes values.csv (word and deciding numbers of every run) and names the entries for stage 2
   python3 tally.py answer               classes.csv and the counts, from the committed csv files
 
@@ -111,21 +110,6 @@ def stage1(work):
     put("results.csv", ["study", "order", "state", "moved", "reproduced"], results)
     print(len(results), "studies:", dict(Counter(r["state"] for r in results)))
     print("compared:", dict(Counter((r["moved"] or "not moved", r["reproduced"]) for r in results if r["state"] == "compared")))
-
-
-def show(work, studies):
-    for study in studies:
-        pages = set()
-        print(f"\n######## {study}")
-        for r in audit.results(work / "s" / study):
-            if r["result"] in MOVED:
-                print("##", r["program"].split("/", 1)[1], r["arguments"][:80], "|", r["result"], f'{r["crossed"]}/{r["seeds"]}', "|", r["page"])
-                seen = 0
-                for k, found in enumerate(r["found"], 1):
-                    for kind, u, v in found:
-                        if kind != "length" and seen < 5:
-                            seen += 1
-                            print(f" K{k} {kind}: {u.strip()[:150]}  ->  {v.strip()[:150]}")
 
 
 def step_of(blocks, program, args):
@@ -268,23 +252,29 @@ def shares(classes, results):
     moved = [s for s in compared if results[s]["moved"]]
     read = {c["study"]: c for c in classes if c["study"] in moved}
     hang = [s for s, c in read.items() if c["result"].startswith("word")]
-    weight = {s: len(moved) / len(read) if s in hang else 0.0 for s in compared} if read else {}
     print("compared:", len(compared), "moved:", len(moved), "read:", len(read), "word hangs:", len(hang))
     print("classes of read:", dict(Counter(c["result"] for c in classes)))
     top = Counter(author[s] for s in compared).most_common(1)[0]
-    rng = random.Random(20270103)
-    for label, keep in (("all", compared), ("without the largest author", [s for s in compared if author[s] != top[0]])):
+    # post hoc: only studies in which every listed program that sets a seed was compared at least once
+    fine, every = defaultdict(set), defaultdict(set)
+    for r in rows_of("commands.csv"):
+        every[r["study"]] |= {r["program"]} if r["result"] != "no seed set" else set()
+        fine[r["study"]] |= {r["program"]} if r["result"] in COMPARED else set()
+    for label, keep in (("all", compared), ("without the largest author", [s for s in compared if author[s] != top[0]]),
+                        ("every program compared", [s for s in compared if every[s] == fine[s]])):
         groups = defaultdict(list)
         for s in keep:
-            groups[author[s]].append(weight.get(s, 0.0))
-        g = list(groups.values())
-        draws = []
-        for _ in range(10000):
-            pick = rng.choices(g, k=len(g))
-            draws.append(sum(map(sum, pick)) / sum(map(len, pick)))
-        draws.sort()
-        share = sum(map(sum, g)) / len(keep)
-        print(f"{label}: {len(keep)} studies of {len(g)} authors, share {share:.4f}, 95% {draws[249]:.4f} to {draws[9749]:.4f}, hanging {sum(s in hang for s in keep)}")
+            groups[author[s]].append((1, s in moved, s in read, s in hang))
+        sums = [[sum(c) for c in zip(*g)] for g in groups.values()]
+
+        def share(part):
+            n, m, r, h = map(sum, zip(*part))
+            return h / r * m / n if r else 0.0  # plan: (hanging among read / read) times (moved / compared)
+
+        rng = random.Random(20270103)
+        draws = sorted(share(rng.choices(sums, k=len(sums))) for _ in range(10000))
+        n, m, r, h = map(sum, zip(*sums))
+        print(f"{label}: {n} studies of {len(sums)} authors, moved {m}, read {r}, hanging {h}, share {share(sums):.4f}, 95% {draws[249]:.4f} to {draws[9749]:.4f}")
     print("largest author holds", top[1], "of", len(compared))
 
 
@@ -292,8 +282,6 @@ def main():
     what, rest = (sys.argv[1:2] or [""])[0], sys.argv[2:]
     if what == "stage1" and rest:
         stage1(Path(rest[0]).resolve())
-    elif what == "show" and rest:
-        show(Path(rest[0]).resolve(), rest[1:])
     elif what == "values" and rest:
         values(Path(rest[0]).resolve())
     elif what == "answer":

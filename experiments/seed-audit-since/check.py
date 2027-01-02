@@ -121,19 +121,25 @@ moved = [s for s in compared if result[s]["moved"]]
 read = [s for s in moved if s in classes]
 hang = [s for s in read if classes[s][0].startswith("word")]
 top, most = Counter(author[s] for s in compared).most_common(1)[0]
+ran, listed_programs = defaultdict(set), defaultdict(set)
+for r in table("commands.csv"):
+    if r["result"] in ("same", "no crossing", "word", "p", "number", "near"):
+        ran[r["study"]].add(r["program"])
+    if r["result"] != "no seed set":
+        listed_programs[r["study"]].add(r["program"])
 shares = []
-rng = random.Random(20270103)
-for keep in (compared, [s for s in compared if author[s] != top]):
-    groups = defaultdict(list)
-    for s in keep:
-        groups[author[s]].append(len(moved) / len(read) if s in hang else 0.0)
-    g = list(groups.values())
-    draws = []
-    for _ in range(10000):
-        pick = rng.choices(g, k=len(g))
-        draws.append(sum(map(sum, pick)) / sum(map(len, pick)))
-    draws.sort()
-    shares.append((len(keep), len(g), sum(map(sum, g)) / len(keep), draws[249], draws[9749]))
+for keep in (compared, [s for s in compared if author[s] != top], [s for s in compared if not listed_programs[s] - ran[s]]):
+    people = list(dict.fromkeys(author[s] for s in keep))
+    has = {a: [s for s in keep if author[s] == a] for a in people}
+    size = {a: (len(has[a]), len(set(has[a]) & set(moved)), len(set(has[a]) & set(read)), len(set(has[a]) & set(hang))) for a in people}
+
+    def estimate(chosen):  # plan: (hanging among read / read) times (moved / compared)
+        total = [sum(size[a][i] for a in chosen) for i in range(4)]
+        return total[3] / total[2] * total[1] / total[0] if total[2] else 0.0
+
+    rng = random.Random(20270103)
+    draws = sorted(estimate(rng.choices(people, k=len(people))) for _ in range(10000))
+    shares.append((len(keep), len(people), estimate(people), draws[249], draws[9749]))
 
 # the page says these numbers
 page = (HERE / "README.md").read_text()
@@ -151,6 +157,8 @@ for text in [f"Of {len(read)} studies with a moved number that we read, {len(han
              f"| moved, not read (the plan reads at most 40) | {len(moved) - len(read)} |",
              f"| all | {shares[0][0]} of {shares[0][1]} authors | {shares[0][2]:.1%}, {100 * shares[0][3]:.1f} to {shares[0][4]:.1%} |",
              f"| without the author with the most studies ({most}) | {shares[1][0]} of {shares[1][1]} authors | {shares[1][2]:.1%}, {100 * shares[1][3]:.1f} to {shares[1][4]:.1%} |",
+             f"(post hoc) | {shares[2][0]} of {shares[2][1]} authors | {shares[2][2]:.1%}, {100 * shares[2][3]:.1f} to {shares[2][4]:.1%} |",
+             f"{len(compared) - sum(len({k for s, k, _, _ in value if s == x}) > 3 for x in classes)} of the {len(compared)} ran on three sets only",
              f"{counts['passed the screen: to run']:,} |", f"{counts['not compared by T-2702']:,} |"]:
     same("README: " + text, text in page, True)
 sys.exit(f"{len(failed)} mismatches" if failed else print(

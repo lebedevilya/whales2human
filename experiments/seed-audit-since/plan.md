@@ -103,3 +103,12 @@ Two studies print another word in some set.
 
 * `echo-dependence` draws 64 seeds per half. Stage 3 draws 9,999 per half. With the published starts the two halves would then share seeds, so the repeat half starts at 111999 (after the first). The leave-one-out range, which is printed but not in the rule, is left out: it grows with the square of the seeds. Same fence, one process per half.
 * `s01-113-cv-vs-duration` already draws 10,000, so there is nothing to raise.
+
+## Note of 3 January 2027, after all results: what a review changed
+
+A separate agent recounted the result from this plan. All points below were settled with every result known.
+
+* **The interval.** `tally.py` had fixed the weight of a hanging study at 114/38 in every resample and every subset. The plan asks for (hanging / read) times (moved / compared), and this is now computed anew for each resample and subset. All studies: 0.0 to 5.4% in place of 0.0 to 4.5%. Without the largest author: 2.1% (0.0 to 6.9%) in place of 1.6% (0.0 to 5.2%). A resample without a read study counts as 0.
+* **Verdict not run.** That rule was applied to the 40 read studies only. Some of the other 276 compared only a check or a calibration. The result page now also gives the share for the studies in which every listed program that sets a seed was compared. This rule is strict: it also drops studies whose verdict ran and whose side program did not.
+* **Exact p.** The word of `s01-113-cv-vs-duration` depends on a sign-flip p over 11 units. These have only 2,048 sign patterns, so `exact.py` counts them all. The same is done for the two studies with a number on its limit (9 and 22 units).
+* **The screen, as coded.** Lines that are only a comment are skipped, and only the steps of a block that are needed for a command that draws are searched. `dill`, `shelve` and `os.environ["HOME"]` are searched too.

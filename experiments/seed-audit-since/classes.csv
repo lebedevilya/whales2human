@@ -38,4 +38,4 @@ s02-8click-cv-vs-duration,holds,2,0,0,
 shared-track,holds,2,0,0,
 rhythm-read,holds,2,0,0,
 s02-6click-ici3-vs-ici2-ratio,holds,2,0,0,
-s01-113-cv-vs-duration,word hangs on the draw,26,1,1,already 10000 draws
+s01-113-cv-vs-duration,word hangs on the draw,26,1,1,"same word: p of G2 .0117, limit .01"
