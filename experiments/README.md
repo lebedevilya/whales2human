@@ -7999,6 +7999,7 @@ interpretation audit, not a held-out test or biological replication. See the
 [T-2702 · Do our verdicts hang on the random numbers?](seed-audit/README.md)
 
 [T-2702 · Do verdicts of our own studies hang on the random numbers?](seed-audit-own/README.md) · 6 of 42 change their word with another set of seeds.
+
 [T-2702 · Do verdicts of other authors' later studies hang on the random numbers?](seed-audit-since/README.md) · 2 of 38 read studies with a moved number change their word with another set of seeds.
 
 [T-1479 · First and last calls of a day](greeting/README.md)
