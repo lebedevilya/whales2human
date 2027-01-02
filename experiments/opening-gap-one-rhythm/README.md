@@ -10,6 +10,19 @@ T-5076 · [#5649](https://github.com/DenisSergeevitch/whales2human/pull/5649) ·
 
 The band rule uses all four gaps, so it ties the first gap to the rest by itself. The comparison therefore shuffles the other three gaps among codas of the same date and band, and keeps only shuffles where every coda stays in its band ([plan](plan.md#comparison-that-carries-the-same-selection)). With no planted relation at all, made-up data in the left band already gave a median r of 0.10. On the real codas the band rule alone gave much more.
 
+### What the shuffle preserves
+
+The shuffle preserves the date and rhythm band. It does not repeat
+the near-copy screen in [intake step 5](plan.md#which-codas-and-their-rhythm).
+For example, take three rows within an otherwise eligible date, in ms,
+in file order: (100,100,100,100), (101,103,100,100), (110,101,100,100).
+All three survive and lie in the left band. Swap the last three gaps
+of rows two and three. Both stay in that band, but the second row
+(101,101,100,100) is now within 2 ms of the first in every gap.
+The comparison therefore tests reassignment of the retained gaps
+under the band constraint. Whether the result survives a shuffle
+that also excludes such matches remains open.
+
 ## Result
 
 The planned floor of R² ≥ 0.0493 did no work: selection alone already gave 0.158 and 0.462. So each "holds" rests on p ≤ 0.05 alone, with no minimum excess ([dated note](plan.md#dated-notes-before-any-score-on-real-codas)).
